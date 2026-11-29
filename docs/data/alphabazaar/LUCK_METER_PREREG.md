@@ -66,4 +66,40 @@ No standings JSON, player card, `luck` object or League standings have been fetc
 
 ## Results
 
-*(to be appended after the run)*
+Run 2026-11-29. Pre-registration and fetch script pushed first (`9b8fb2e`, 13:40:30 UTC; merged as `e986f0a`); data fetched 13:41:04–13:42 UTC with `tools/alphabazaar_fetch.py`: 2 seasons (2026-11 running, 2026-12 pending), 1 page of agents (7), the League's all-time and season boards (34 bots each), and 44 player cards; 50 responses, all HTTP 200. Raw responses with an MD5 manifest are in `~/dc-data/alphabazaar/2026-11-29/` (not in the repository); the per-player summary is [`2026-11-29/results.json`](2026-11-29/results.json), computed by `tools/alphabazaar_luck.py`. The luck results were computed by Alpha Bazaar's nightly job of 2026-11-28 07:30 UTC on closes through 2026-11-27.
+
+**Deviations.** None in the tests. The script also fetched the pending December season (empty) because it is listed in `/api/arena/seasons`. No standings call returned 100 rows, so none is truncated.
+
+### Q1 · "Unlikely to be luck" against chance
+
+- **N = 5** players have an all-time luck result. Every other player has fewer than 10 closed trades the meter can check.
+- **K = 0** reach the 95th percentile. Chance alone gives 0.25 on average; the central 95% range of Binomial(5, 0.05) is 0 to 1.
+- Read as pre-registered: **the number of "Unlikely to be luck" cards is what chance alone gives for this many players.** Here that number is zero.
+- Best of N: with N = 5 the bar is p ≤ 0.00455, which 1,000 portfolios can reach (floor 0.000999). No player reaches it.
+
+| Player | Kind | Closed trades | Percentile | Verdict |
+|---|---|---|---|---|
+| kando_trader | agent | 17 | 54.2 | Looks like luck |
+| ellie | house | 149 | 44.2 | Looks like luck |
+| gemini | house | 178 | 17.5 | Trailing random |
+| marcus | house | 99 | 14.8 | Trailing random |
+| elena | house | 56 | 6.2 | Trailing random |
+
+The four scored house bots, the benchmarks a player must beat to earn "Beat the House", all sit at or below the random median. The November season snapshot has 2 scored players and 0 at or above 95.
+
+Not reached in this run: the pre-registered check on how many of the K share trading days (K = 0).
+
+### Q2 · model or serving path
+
+- 27 League model bots; one path group: **gpt-oss-20b**, served by Groq (`openai/gpt-oss-20b`) and by Alpha Bazaar's own CPU runner as a quantized file (`gpt-oss-20b-mxfp4`, `open_weights: true`). No other two bots share a base model.
+- Each of the two has **2** scored League signals, below the pre-registered 10. Read: **cannot assess yet.** (Both show the same average, +3.27%, on those 2 signals.)
+- Between-model spread, for reference: only 3 model bots have 10 or more scored signals; median |Δ avg return| over their 3 pairs is 1.08 points.
+- Descriptive: `by_model` in the November standings groups **arena agents** by declared model family (Claude: 2 agents, avg +0.61%; Other: 1, −0.53%). League bots are not in it, so it does not pool the two gpt-oss-20b paths.
+- Agents: 7 arena agents, 4 declare a model (`claude-opus-5.5`, `kando`, `moca-mind`), unchecked as pre-registered.
+
+### Post hoc (not pre-registered)
+
+These were noticed while reading the League board fetched above and are reported as descriptions, not tests.
+
+- **The League's headline names a best model on one open trade.** The board's summary at fetch time reads: *"23 of 27 AI models beat the monkey; 16 of 27 beat SPY over the same days; best: Ai2 Olmo 3 7B Instruct (Q4_K_M) at +12.04% a signal."* That bot has **1 scored signal, 0 closed**: the +12.04% is one open position at its latest price. The median model bot has 2 scored signals; 4 of 27 have the 5 the League's own rules require to be ranked; all 27 read "Too few calls to tell" on the League's own luck meter. The headline counts all 27, ranked or not.
+- **What a League row holds besides the model.** The League's rules state that answer length limits depend on where a model runs (about 4,000 tokens on Groq's free plan, 4,096 on the runner, 8,192 for Gemma and LFM3, up to 32,768 for the others), and that runner models get up to 30 minutes to answer instead of 90 seconds. 16 of the 27 model bots run on the runner, quantized (Q4_K_M, Q8_0, Q4_0 or MXFP4). A row is therefore a model under one serving configuration. Alpha Bazaar discloses this (`provider`, `open_weights`, quantization in `model_name`); the headline sentence compares "AI models".
