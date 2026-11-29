@@ -133,6 +133,7 @@ of its rows where I had put them. This repo is the **third-party-vendor** instan
 | **Evidence Deflator** (this repo) ← you are here | third-party risk vendors | do these vendors answer the same question? |
 | [assay](https://github.com/Beltran12138/assay) | LLM-as-judge | does this metric measure what its name claims? |
 | [prophetmap](https://github.com/Beltran12138/prophetmap) | self-built equity scoring | does my own score survive my own rule? |
+| [agent-tool-interop](https://github.com/Beltran12138/agent-tool-interop) | coding-agent tool use and serving paths | is this behaviour the model's, or the path that served it? *(candidate domain, not yet in the evidence table)* |
 | `ai-game-bench` *(local, not published)* | multi-agent game testbed | can this metric detect a failure I injected on purpose? |
 
 The argument → [`docs/same-question.md`](./docs/same-question.md) ·
