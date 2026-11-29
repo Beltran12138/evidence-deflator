@@ -486,6 +486,9 @@ t    = 夏普 × √(数据年数)</div>
  <li>尾部提示看的是过去各周的形状。卖尾部风险、又按近期波动率调整仓位的策略，可以在大亏之前、以及缩小仓位后的大亏前后，一直保持正常的形状。</li>
 </ul>
 
+<h2 id="other-domains">同一个问题，在其他领域</h2>
+<p>这一页背后的问题是：一个来源回答的，是不是你以为它在回答的那个问题。这个问题在交易记录之外也会出现。<a href="https://github.com/Beltran12138/assay">assay</a> 拿它问 LLM 评分器：一个分数测的是不是它名字说的东西？<a href="https://github.com/Beltran12138/agent-tool-interop">agent-tool-interop</a> 拿它问编程 agent：测到的行为属于模型，还是属于背后那条服务路径？几个领域里反复出现的失效，汇总在<a href="https://github.com/Beltran12138/evidence-deflator/blob/main/docs/failure-families.md">失效族</a>（英文）。</p>
+
 <h2 id="reading">延伸阅读</h2>
 <p class="small">Lo, “The Statistics of Sharpe Ratios” (2002). Bailey &amp; López de Prado, “The Deflated Sharpe Ratio” (2014). Zhang &amp; Stadie, “Temporal Leakage in LLM Backtesting” (arXiv 2608.02985).</p>
 </article>
