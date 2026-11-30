@@ -166,6 +166,7 @@ AUDIT_TAGS = {  # short status shown in lists; the finding text comes from audit
     "017": ("0 of 3 S-tier clear the bar", "amber"),
     "018": ("0 of 12 clear after cutoff", "red"),
     "019": ("0 of 80 report a production loss", "grey"),
+    "021": ("Memory leaks past the price", "red"),
 }
 
 
