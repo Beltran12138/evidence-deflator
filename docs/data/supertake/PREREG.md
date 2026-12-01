@@ -87,3 +87,62 @@ Prediction, written before any price is fetched: none of the five clears 0.02275
 - **Holdings over time.** Only the holdings at T0 are visible.
 
 ## Results
+
+Written 2026-12-01 after the run. Numbers: [`2026-12-01/results.json`](2026-12-01/results.json) (pre-registered) and [`2026-12-01/posthoc.json`](2026-12-01/posthoc.json) (post hoc).
+
+### Run
+
+- T0 = 2026-12-01T13:57:36Z (08:57 ET, before the open). Exit = close of 2026-11-30.
+- The sitemap at T0 listed 1,950 take pages. 1,934 returned HTTP 200; 16 timed out (status 0) and are listed in `results.json` under `errors`, not refetched. 81 pages show no return (not yet running). **N = 1,853.**
+- The crawl took four hours, not the hour planned: the site answered slowly (about 7 s a page). It ended at 17:59Z. Almost every page was read while the market was open, so a page's shown return includes part of 1 December, while exit is the 30 November close. See deviations.
+- The home page's five "Top takes" were the same five takes, in the same order, at the start and at the end of the crawl.
+- 19 of 2,432 held symbols have no Yahoo price: 12 crypto tickers (ADA, SOL, DOGE and others, which Yahoo lists under another symbol), 4 option contracts, GLDD, OURA and WWD. They are left out of pool U. No top-five take holds any of them. U has 2,405 tickers.
+
+### Q1
+
+- N = 1,853: 1,555 Practice, 298 Real money. Median shown return −2.8%; 38.3% above zero; 50.6% above SPY over the same days.
+- The board's five rank **1, 2, 12, 3, 4** in P by shown return. So the pre-registered read is "**the board is not a plain sort**": the board's third take (+18.4% on the board at T0) showed +15.3% when its page was read at 16:52Z, and ranks 12th; the fifth highest in P is a different take (+16.4%). This read is confounded by timing (pages were read hours apart, during trading), so it cannot separate "not a sort" from "a sort at a different moment".
+- The board's five are all Practice; in P, 84% are.
+- Cohorts (since date within 3 days): 488 to 568 takes each, medians −5.55% to −5.9%, 33% to 35% above zero; SPY over the same days −3.9% to −4.3%. Within its cohort, each board take ranks 1, 2, 7, 3 and 4.
+
+### Replication gate
+
+All five pass. Recomputed at the 30 November close against the shown return: 26.2 vs 26.3, 22.6 vs 21.9, 15.4 vs 15.3, 16.0 vs 17.8, 20.0 vs 16.9.
+
+### Q2
+
+| Board # | Shown | Random baskets ≥ shown (of 200,000) | p | Clears 0.02275 / 1,853 = 1.23 × 10⁻⁵ | Clears 0.02275 (single record) |
+|---|---|---|---|---|---|
+| 1 | 26.3% | 0 | 5.0 × 10⁻⁶ | **yes** | yes |
+| 2 | 21.9% | 2 | 1.5 × 10⁻⁵ | no | yes |
+| 3 | 15.3% | 4,564 | 0.023 | no | no (just above) |
+| 4 | 17.8% | 64 | 3.2 × 10⁻⁴ | no | yes |
+| 5 | 16.9% | 45 | 2.3 × 10⁻⁴ | no | yes |
+
+Pre-registered read for #1: "beats random baskets from the same names by more than the best of N takes would by chance". For #2 to #5: "within what random baskets of the same shape give by chance". **The prediction (none of the five clears) was wrong for #1.** Its p is at the floor that M = 200,000 can resolve.
+
+### Secondary
+
+- Real money takes showing "after money added": 31 of 298.
+- Copies: 184 takes have at least one; 680 copies in all. Spearman's rho between copies and shown return: 0.17. The top 10% of takes by shown return hold 47% of all copies.
+- 249 takes in P are copies; 248 have their original in P. Median copy minus original: −4.65 percentage points; the median copy started 32.5 days after its original.
+
+### Post hoc (not pre-registered): is the random-basket null calibrated?
+
+Script: `tools/supertake_posthoc.py`. The same null was run for every take in P whose tickers all have prices (1,683 takes, 2,000 random baskets each). If takes behaved like random baskets of their shape, about 2.5% would land in each 2.5% tail.
+
+- **15.3%** land in the upper tail and **19.1%** in the lower tail. Measured as z against its own null, takes have a standard deviation of **2.27**, not 1.
+- So takes are far more spread out than random baskets of the same shape, in both directions, and more of them are below the null's lower tail than above its upper tail. A take built on one theme holds correlated names, and random draws do not. The null is too narrow, and the pre-registered Q2 overstates every take's rarity.
+- Board #1's z is 5.9; among the 1,683 takes, 26 have a higher z. Divided by the spread of z across takes (2.27) it is 2.6, one-sided p ≈ 0.005, far above 1.23 × 10⁻⁵.
+- Board #1 and #2 share 10 of their tickers (IT services and government consulting: ACN, IBM, EPAM, BAH, CACI, LDOS, SAIC and others). The top two of the board are one sector bet, not two results.
+- Board #3 holds 25% in SOXS, a 3× inverse semiconductor ETF, which the null treats as one ordinary ticker.
+
+**Reading the two together.** The pre-registered test clears #1. The post-hoc check shows that test cannot be trusted at this tail: the null is too narrow for theme baskets, and against the spread of real takes #1 is unremarkable for a set of 1,853. This audit takes the post-hoc reading as the finding and reports the pre-registered result and the failed prediction beside it.
+
+### Deviations
+
+1. **Pre-registration frozen locally, not published before the run.** Commit `1956a0a` and the MD5 of this file (`202e7192e56682814dbf4093ca2c299e`) were recorded before the full fetch. It was not pushed until after.
+2. **Matching board entries to pages.** The pre-registration did not say how; the first script matched by title. Titles are not unique (copies keep the title), and 3 of 5 had several matches. Changed, before any Q2 number for those three was seen, to the take id that the board's own list carries. The other two Q2 numbers had already been seen.
+3. **Timing.** Pages were read 14:00–17:59Z, mostly during trading on 1 December. Exit is the 30 November close. The gate absorbed this for all five.
+4. **Copy-vs-original** was missing from the first script and added after the main results were seen. It does not touch Q1 or Q2.
+5. **Earlier exploratory read.** 47 pages were read before this file was written (listed above).
