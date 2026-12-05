@@ -79,3 +79,27 @@ Reads: a family's lead at or below its expected inflation → "the family's best
 - Who stands behind "Individual AI Researcher": the label is shared, and families are inferred from names.
 
 ## Results
+
+Written 2026-12-05 after Q1 and Q2 were run on the frozen fetch. Numbers: [`2026-12-05/results.json`](2026-12-05/results.json). Script: `tools/futurex_board.py`, written after this file was frozen (commit `cbaef97`, MD5 `80fa47724e5a4e68b4c1a9c6ffb98dc6`). Q3 is pending until new weeks are posted.
+
+### Data
+
+- 65 weeks (2025-07-w4 to 2026-11-w4; no row is missing a score). 2,017 week–entry values: 4 entries appeared twice in one week and were averaged (the file did not say how to treat that).
+- 920 distinct entries; 326 have at least one pair of appearances within 4 weeks; 1,085 pairs.
+
+### Q1
+
+- **ρ = 0.64** (95% interval 0.50 to 0.72). Relative scores have a standard deviation of 9.1 points: 7.3 points that persist (σ_skill) and **5.5 points of week-to-week noise** (σ_noise).
+- Across the 65 weeks, P(the observed #1 is the best entry that week) ranges from 0.33 to 0.51; **median 0.42**. It is below 0.5 in 63 of 65 weeks. The observed #1's true rank averages about 3 (median over weeks 2.97); in the largest week (2026-09-w1, 77 entries) it is 4.9.
+- Read: **"a weekly #1 on FutureX is more likely than not to be some other entry's week."** ρ's lower bound is 0.50, so one week's score does carry over: the board is noisy, not random.
+
+### Q2
+
+- On the overall board (23 entries), one family has more than one entry: Kimi K3 with OPS-Agentic-Search, 6 variants (S10.2, S10.5, S10.3, S7, S1, S4), median 4.5 weeks. Its best variant is 3.0 points above the family's mean; picking the best of 6 gives 3.3 from noise alone. Read: **"the family's best variant is within what picking the best of k gives."**
+- The board's #1 (S10.2, 53.43 over 4 weeks) against #2 (S10.5, 51.90 over 4 weeks): **t = 0.39**. Read: **"#1 and #2 cannot be told apart."** They are two variants of the same agent.
+
+### Deviations
+
+1. **Local freeze only.** The pre-registration was committed locally and its MD5 recorded before any computation; it was not published before Q1 and Q2 were run. For Q3 the public timestamp is the push of this branch, which precedes every new week used.
+2. **Duplicate rows within a week** (4 cases) were averaged; not specified in advance.
+3. **The data was seen before the file was written** (listed above), so Q1 and Q2 are analyses planned after looking at the data, with the computations themselves run after the freeze. Only Q3 is clean.
