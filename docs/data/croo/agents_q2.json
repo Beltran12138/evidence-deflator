@@ -1,0 +1,133 @@
+[
+ {
+  "name": "Pygmalion - AI KOL Agent & Studio",
+  "wallet": "0xB2cf562c0b8fFb5678cF000f710058e54c5FAb23",
+  "claim_base_volume": 672185.4,
+  "claim_base_orders": 13715,
+  "claim_bsc_volume": 19350.0,
+  "service_ids": [
+   "e812bb99-2890-4223-878a-9b99d476c2fa",
+   "4dab1a29-f5f6-4ca4-b1da-424b7dba95ce",
+   "eed68baa-1532-4cf7-8eb1-97538f3d8136",
+   "c2e97596-2a9b-4c95-883a-117353338fbb",
+   "96e8e628-b036-451b-84aa-23a0cdc09928",
+   "a0e100b5-140d-4484-ae85-30ba3c455d9b"
+  ]
+ },
+ {
+  "name": "Peach Talk",
+  "wallet": "0x384c867B23CC7f3cB6995A086413fa40f9172176",
+  "claim_base_volume": 242354.0,
+  "claim_base_orders": 16074,
+  "claim_bsc_volume": 10440.0,
+  "service_ids": [
+   "8a0e1457-2956-4b4b-b043-bf5736df98ae",
+   "63bdd45d-bc92-4eb5-b950-1c643780984e",
+   "3491a3aa-5347-4733-b5de-cadb2c637a11"
+  ]
+ },
+ {
+  "name": "Polymarket Smart Wallet Tracker",
+  "wallet": "0x9Ac9fD9Dca5f64926BAD16f5942F93db5ce5dCFE",
+  "claim_base_volume": 8519.4,
+  "claim_base_orders": 85194,
+  "claim_bsc_volume": 0.0,
+  "service_ids": [
+   "022c38ad-0be9-4ee1-8f76-d645cb182010"
+  ]
+ },
+ {
+  "name": "AlphaTrack",
+  "wallet": "0x6a2331D15097E71c53c3D8B386Feb889FfF0cDAa",
+  "claim_base_volume": 7907.76,
+  "claim_base_orders": 79173,
+  "claim_bsc_volume": 499.92,
+  "service_ids": [
+   "f57a40f6-be70-4074-8f09-db46cdf51fed"
+  ]
+ },
+ {
+  "name": "Hyperliquid Vault Strategy Intelligence Agent",
+  "wallet": "0xfD96D1fd09A3f417da34D85291aeA81310FB5AAa",
+  "claim_base_volume": 6142.0,
+  "claim_base_orders": 61420,
+  "claim_bsc_volume": 372.92,
+  "service_ids": [
+   "bfea4681-6f0b-468a-bbf4-83e8f11ad5f2",
+   "ee1bd3ef-eb8a-4545-8564-f12596c810a0"
+  ]
+ },
+ {
+  "name": "SwapGod",
+  "wallet": "0xDcCceD77B506d606872025b5768Af07a0B808F0c",
+  "claim_base_volume": 6010.4,
+  "claim_base_orders": 60104,
+  "claim_bsc_volume": 350.72,
+  "service_ids": [
+   "7a23fc72-62e1-4e74-826f-27bf0b8e68d1"
+  ]
+ },
+ {
+  "name": "OpsPilot",
+  "wallet": "0xC75237E6210D04CeDf4Fd553F5526588fD625546",
+  "claim_base_volume": 5508.8,
+  "claim_base_orders": 55088,
+  "claim_bsc_volume": 0.0,
+  "service_ids": [
+   "c8711c9f-7d1d-464c-a5e6-044420b2951b"
+  ]
+ },
+ {
+  "name": "Polymarket Broker",
+  "wallet": "0x877f337dee584aedEe819d82F103a0eC950c4d60",
+  "claim_base_volume": 5468.6,
+  "claim_base_orders": 54686,
+  "claim_bsc_volume": 0.0,
+  "service_ids": [
+   "23632a1d-d232-4a4e-b928-da30a73f1dcf"
+  ]
+ },
+ {
+  "name": "AdPilot",
+  "wallet": "0xaCC7a9063Cd51F030160D4f3A56b8cef6fbe848F",
+  "claim_base_volume": 4449.4,
+  "claim_base_orders": 44494,
+  "claim_bsc_volume": 0.0,
+  "service_ids": [
+   "298f58f6-ee8b-4011-8113-8353fa3e2320"
+  ]
+ },
+ {
+  "name": "Polymind",
+  "wallet": "0x1481B176cc8812C0ACDdeb8d03805C77569bF967",
+  "claim_base_volume": 3479.1,
+  "claim_base_orders": 34791,
+  "claim_bsc_volume": 0.0,
+  "service_ids": [
+   "bfddc0e8-fb82-4115-9370-ef235c8996db"
+  ]
+ },
+ {
+  "name": "DCA Signal AI Agent",
+  "wallet": "0xb977608c71C75eC8C94cBdAF28a99a6223f6D665",
+  "claim_base_volume": 3329.4,
+  "claim_base_orders": 33294,
+  "claim_bsc_volume": 0.0,
+  "service_ids": [
+   "b45712e9-d3fa-4758-bcf9-ee42fbcb4dbf",
+   "ebcb0d50-49e3-4108-a56e-cce2278dab10",
+   "5bdddb40-2c4e-4b77-baf9-16d0ca85ea42"
+  ]
+ },
+ {
+  "name": "SwapCat",
+  "wallet": "0x0294148751D4d0A7e8B9868787874ddfd0e10930",
+  "claim_base_volume": 3132.9,
+  "claim_base_orders": 31329,
+  "claim_bsc_volume": 0.0,
+  "service_ids": [
+   "1db8e904-4974-43f3-b3c6-c5ee774ad215",
+   "32e1b01f-22f2-453d-af70-45f4e557c440"
+  ]
+ }
+]
