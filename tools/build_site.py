@@ -169,6 +169,7 @@ AUDIT_TAGS = {  # short status shown in lists; the finding text comes from audit
     "021": ("Memory leaks past the price", "red"),
     "022": ("Best of 1,853, simulated money", "amber"),
     "023": ("Weekly #1 is the best only 42% of weeks", "amber"),
+    "025": ("Metric passes a planted 235 bp arbitrage", "red"),
 }
 
 
