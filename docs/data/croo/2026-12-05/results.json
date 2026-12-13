@@ -1,0 +1,380 @@
+{
+ "cut_block": 66584811,
+ "Q1": {
+  "settled": 977997.064193,
+  "settled_orders": 628075,
+  "by_version": {
+   "v1": {
+    "settled": 5.07315,
+    "orders": 380
+   },
+   "v2": {
+    "settled": 977991.991043,
+    "orders": 627695
+   }
+  },
+  "other_tokens": {},
+  "escrow_locked": 980713.799323,
+  "escrow_refunded": 2712.53151,
+  "orders_created": 632263,
+  "fees": 97799.200348,
+  "claim": {
+   "S_high": 974432.45958,
+   "S_low": 943271.269003,
+   "N_high": 622398,
+   "N_low": 607500
+  },
+  "R_S": 1.036814219123523,
+  "R_N": 1.0338683127572017,
+  "R_S_high_claim": 1.0036581341045805,
+  "R_N_high_claim": 1.0091211732685517,
+  "read_S": "backed",
+  "read_N": "backed",
+  "by_month": [
+   {
+    "month": "2026-04",
+    "settled": 0.06733,
+    "orders": 355
+   },
+   {
+    "month": "2026-05",
+    "settled": 630.59582,
+    "orders": 214
+   },
+   {
+    "month": "2026-06",
+    "settled": 103043.07335,
+    "orders": 66454
+   },
+   {
+    "month": "2026-07",
+    "settled": 343224.328513,
+    "orders": 227807
+   },
+   {
+    "month": "2026-08",
+    "settled": 194711.94118,
+    "orders": 124220
+   },
+   {
+    "month": "2026-09",
+    "settled": 125048.923,
+    "orders": 80604
+   },
+   {
+    "month": "2026-10",
+    "settled": 111426.086,
+    "orders": 65272
+   },
+   {
+    "month": "2026-11",
+    "settled": 83354.266,
+    "orders": 53779
+   },
+   {
+    "month": "2026-12",
+    "settled": 16557.783,
+    "orders": 9370
+   }
+  ],
+  "to_2026_09_28": {
+   "block": 51925326,
+   "settled": 758539.174193,
+   "orders": 494153,
+   "ratio_vs_docs_all_chain": 0.98865055737331,
+   "orders_ratio_vs_docs": 0.9887588515540118
+  }
+ },
+ "Q2": [
+  {
+   "name": "Pygmalion - AI KOL Agent & Studio",
+   "claim_low": 652835.4,
+   "claim_high": 672185.4,
+   "claim_orders": 13715,
+   "a_by_wallet": 604966.86,
+   "a_by_wallet_n": 13715,
+   "a_by_service": 604966.86,
+   "a_by_service_n": 13715,
+   "a": 604966.86,
+   "a_n": 13715,
+   "a_gross_by_wallet": 672185.4,
+   "R_a": 0.9266759431244077,
+   "R_a_orders": 1.0,
+   "b_usdc_in": 604966.86,
+   "b_transfers": 13715,
+   "b_from_vaults": 604966.86,
+   "R_b": 0.9266759431244077,
+   "read_a": "backed",
+   "read_b": "backed"
+  },
+  {
+   "name": "Peach Talk",
+   "claim_low": 231914.0,
+   "claim_high": 242354.0,
+   "claim_orders": 16074,
+   "a_by_wallet": 218118.6,
+   "a_by_wallet_n": 16074,
+   "a_by_service": 218118.6,
+   "a_by_service_n": 16074,
+   "a": 218118.6,
+   "a_n": 16074,
+   "a_gross_by_wallet": 242354.0,
+   "R_a": 0.9405150184982365,
+   "R_a_orders": 1.0,
+   "b_usdc_in": 218418.6,
+   "b_transfers": 16075,
+   "b_from_vaults": 218118.6,
+   "R_b": 0.941808601464336,
+   "read_a": "backed",
+   "read_b": "backed"
+  },
+  {
+   "name": "Polymarket Smart Wallet Tracker",
+   "claim_low": 8519.4,
+   "claim_high": 8519.4,
+   "claim_orders": 85194,
+   "a_by_wallet": 7667.55,
+   "a_by_wallet_n": 85195,
+   "a_by_service": 7667.55,
+   "a_by_service_n": 85195,
+   "a": 7667.55,
+   "a_n": 85195,
+   "a_gross_by_wallet": 8519.5,
+   "R_a": 0.9000105641242342,
+   "R_a_orders": 1.0000117379158158,
+   "b_usdc_in": 7667.55,
+   "b_transfers": 85195,
+   "b_from_vaults": 7667.55,
+   "R_b": 0.9000105641242342,
+   "read_a": "backed",
+   "read_b": "backed"
+  },
+  {
+   "name": "AlphaTrack",
+   "claim_low": 7407.84,
+   "claim_high": 7907.76,
+   "claim_orders": 79173,
+   "a_by_wallet": 7117.074,
+   "a_by_wallet_n": 79174,
+   "a_by_service": 7117.074,
+   "a_by_service_n": 79174,
+   "a": 7117.074,
+   "a_n": 79174,
+   "a_gross_by_wallet": 7907.86,
+   "R_a": 0.9607488822652757,
+   "R_a_orders": 1.000012630568502,
+   "b_usdc_in": 7117.074,
+   "b_transfers": 79174,
+   "b_from_vaults": 7117.074,
+   "R_b": 0.9607488822652757,
+   "read_a": "backed",
+   "read_b": "backed"
+  },
+  {
+   "name": "Hyperliquid Vault Strategy Intelligence Agent",
+   "claim_low": 5769.08,
+   "claim_high": 6142.0,
+   "claim_orders": 61420,
+   "a_by_wallet": 5527.89,
+   "a_by_wallet_n": 61421,
+   "a_by_service": 5527.89,
+   "a_by_service_n": 61421,
+   "a": 5527.89,
+   "a_n": 61421,
+   "a_gross_by_wallet": 6142.1,
+   "R_a": 0.9581926407676788,
+   "R_a_orders": 1.0000162813415825,
+   "b_usdc_in": 7027.69,
+   "b_transfers": 61422,
+   "b_from_vaults": 5527.89,
+   "R_b": 1.2181647680392713,
+   "read_a": "backed",
+   "read_b": "backed"
+  },
+  {
+   "name": "SwapGod",
+   "claim_low": 5659.679999999999,
+   "claim_high": 6010.4,
+   "claim_orders": 60104,
+   "a_by_wallet": 5409.45,
+   "a_by_wallet_n": 60105,
+   "a_by_service": 5409.45,
+   "a_by_service_n": 60105,
+   "a": 5409.45,
+   "a_n": 60105,
+   "a_gross_by_wallet": 6010.5,
+   "R_a": 0.9557872529895683,
+   "R_a_orders": 1.0000166378277653,
+   "b_usdc_in": 5409.45,
+   "b_transfers": 60105,
+   "b_from_vaults": 5409.45,
+   "R_b": 0.9557872529895683,
+   "read_a": "backed",
+   "read_b": "backed"
+  },
+  {
+   "name": "OpsPilot",
+   "claim_low": 5508.8,
+   "claim_high": 5508.8,
+   "claim_orders": 55088,
+   "a_by_wallet": 4958.01,
+   "a_by_wallet_n": 55089,
+   "a_by_service": 4958.01,
+   "a_by_service_n": 55089,
+   "a": 4958.01,
+   "a_n": 55089,
+   "a_gross_by_wallet": 5508.9,
+   "R_a": 0.9000163374963694,
+   "R_a_orders": 1.0000181527737437,
+   "b_usdc_in": 4958.01,
+   "b_transfers": 55089,
+   "b_from_vaults": 4958.01,
+   "R_b": 0.9000163374963694,
+   "read_a": "backed",
+   "read_b": "backed"
+  },
+  {
+   "name": "Polymarket Broker",
+   "claim_low": 5468.6,
+   "claim_high": 5468.6,
+   "claim_orders": 54686,
+   "a_by_wallet": 4921.74,
+   "a_by_wallet_n": 54686,
+   "a_by_service": 4921.74,
+   "a_by_service_n": 54686,
+   "a": 4921.74,
+   "a_n": 54686,
+   "a_gross_by_wallet": 5468.6,
+   "R_a": 0.8999999999999999,
+   "R_a_orders": 1.0,
+   "b_usdc_in": 4921.74,
+   "b_transfers": 54686,
+   "b_from_vaults": 4921.74,
+   "R_b": 0.8999999999999999,
+   "read_a": "partly backed",
+   "read_b": "partly backed"
+  },
+  {
+   "name": "AdPilot",
+   "claim_low": 4449.4,
+   "claim_high": 4449.4,
+   "claim_orders": 44494,
+   "a_by_wallet": 4004.55,
+   "a_by_wallet_n": 44495,
+   "a_by_service": 4004.55,
+   "a_by_service_n": 44495,
+   "a": 4004.55,
+   "a_n": 44495,
+   "a_gross_by_wallet": 4449.5,
+   "R_a": 0.9000202274463974,
+   "R_a_orders": 1.0000224749404414,
+   "b_usdc_in": 4004.55,
+   "b_transfers": 44495,
+   "b_from_vaults": 4004.55,
+   "R_b": 0.9000202274463974,
+   "read_a": "backed",
+   "read_b": "backed"
+  },
+  {
+   "name": "Polymind",
+   "claim_low": 3479.1,
+   "claim_high": 3479.1,
+   "claim_orders": 34791,
+   "a_by_wallet": 3131.19,
+   "a_by_wallet_n": 34791,
+   "a_by_service": 3131.19,
+   "a_by_service_n": 34791,
+   "a": 3131.19,
+   "a_n": 34791,
+   "a_gross_by_wallet": 3479.1,
+   "R_a": 0.9,
+   "R_a_orders": 1.0,
+   "b_usdc_in": 3131.19,
+   "b_transfers": 34791,
+   "b_from_vaults": 3131.19,
+   "R_b": 0.9,
+   "read_a": "backed",
+   "read_b": "backed"
+  },
+  {
+   "name": "DCA Signal AI Agent",
+   "claim_low": 3329.4,
+   "claim_high": 3329.4,
+   "claim_orders": 33294,
+   "a_by_wallet": 2996.46,
+   "a_by_wallet_n": 33294,
+   "a_by_service": 2996.46,
+   "a_by_service_n": 33294,
+   "a": 2996.46,
+   "a_n": 33294,
+   "a_gross_by_wallet": 3329.4,
+   "R_a": 0.9,
+   "R_a_orders": 1.0,
+   "b_usdc_in": 2996.46,
+   "b_transfers": 33294,
+   "b_from_vaults": 2996.46,
+   "R_b": 0.9,
+   "read_a": "backed",
+   "read_b": "backed"
+  },
+  {
+   "name": "SwapCat",
+   "claim_low": 3132.9,
+   "claim_high": 3132.9,
+   "claim_orders": 31329,
+   "a_by_wallet": 2819.7,
+   "a_by_wallet_n": 31330,
+   "a_by_service": 2819.7,
+   "a_by_service_n": 31330,
+   "a": 2819.7,
+   "a_n": 31330,
+   "a_gross_by_wallet": 3133.0,
+   "R_a": 0.9000287273771904,
+   "R_a_orders": 1.0000319193079894,
+   "b_usdc_in": 2819.7,
+   "b_transfers": 31330,
+   "b_from_vaults": 2819.7,
+   "R_b": 0.9000287273771904,
+   "read_a": "backed",
+   "read_b": "backed"
+  }
+ ],
+ "Q3": [
+  {
+   "name": "Pygmalion - AI KOL Agent & Studio",
+   "wallet": "0xb2cf562c0b8ffb5678cf000f710058e54c5fab23",
+   "requestors": 317,
+   "paid_total": 672185.4,
+   "top1_share": 0.006084630817628589,
+   "top5_share": 0.028199065317396063,
+   "payout_recipients": 8,
+   "top10_spend": 36120.0,
+   "round_trip_share": 1.0,
+   "read": "most came back",
+   "largest_funders": [
+    {
+     "kind": "eoa",
+     "of_top10": 10
+    }
+   ]
+  },
+  {
+   "name": "Peach Talk",
+   "wallet": "0x384c867b23cc7f3cb6995a086413fa40f9172176",
+   "requestors": 308,
+   "paid_total": 242354.0,
+   "top1_share": 0.005116482500804608,
+   "top5_share": 0.02412999166508496,
+   "payout_recipients": 7,
+   "top10_spend": 11128.0,
+   "round_trip_share": 0.0,
+   "read": "no sign",
+   "largest_funders": [
+    {
+     "kind": "eoa",
+     "of_top10": 10
+    }
+   ]
+  }
+ ]
+}

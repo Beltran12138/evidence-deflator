@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Audit 024 · CROO&#x27;s Agent Store (AI agents selling services for USDC; Store totals for 74 Base agents) against its own contracts on Base · Evidence Deflator</title>
+<meta name="description" content="Pre-registered: backed. $977,997 settled on chain over 628,075 orders, against the Store&#x27;s $974,432 and 622,398; the 12 largest agents match order for order and to within $0.10. The 10% fee the docs call waived is charged on chain. 93.5% of settlement is two agents; exploratory: one wallet funded the buyers who paid 99.9% of their revenue, and none of the 3,046 buyers of any other agent. Who controls it, the chain does not say. Forward reading on or after 2027-01-05.">
+<link rel="canonical" href="https://evidencedeflator.com/audits/024-croo-agent-store.html">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Evidence Deflator">
+<meta property="og:title" content="Audit 024 · CROO&#x27;s Agent Store (AI agents selling services for USDC; Store totals for 74 Base agents) against its own contracts on Base · Evidence Deflator">
+<meta property="og:description" content="Pre-registered: backed. $977,997 settled on chain over 628,075 orders, against the Store&#x27;s $974,432 and 622,398; the 12 largest agents match order for order and to within $0.10. The 10% fee the docs call waived is charged on chain. 93.5% of settlement is two agents; exploratory: one wallet funded the buyers who paid 99.9% of their revenue, and none of the 3,046 buyers of any other agent. Who controls it, the chain does not say. Forward reading on or after 2027-01-05.">
+<meta property="og:url" content="https://evidencedeflator.com/audits/024-croo-agent-store.html">
+<meta property="og:image" content="https://evidencedeflator.com/leaderboard/og-2026-10.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='4' fill='%2315171C'/%3E%3Crect x='3' y='4' width='18' height='2' fill='%23E66A4B'/%3E%3Crect x='4.5' y='13' width='3' height='7' fill='%23FAF9F6'/%3E%3Crect x='9.5' y='9.5' width='3' height='10.5' fill='%23FAF9F6'/%3E%3Crect x='14.5' y='15' width='3' height='5' fill='%23FAF9F6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<script>try{if(localStorage.getItem('ed_theme')==='dark')document.documentElement.dataset.theme='dark'}catch(e){}
+function edTheme(){var d=document.documentElement,on=d.dataset.theme!=='dark';if(on)d.dataset.theme='dark';else delete d.dataset.theme;try{on?localStorage.setItem('ed_theme','dark'):localStorage.removeItem('ed_theme')}catch(e){}}</script>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:opsz,wght@6..72,500;6..72,600&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<link rel="stylesheet" href="/assets/chrome.css?v=113795f9">
+<link rel="stylesheet" href="/assets/site.css?v=4318b782">
+<script defer src="https://static.cloudflareinsights.com/beacon.min.js" data-cf-beacon='{"token": "e38b718917cf4c2891f9038a6a597a88", "spa": true}'></script>
+</head>
+<body>
+<header class="site-header"><div class="container">
+<a class="brand" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="2.2" fill="var(--accent)"/><rect x="3.5" y="13" width="3.2" height="8" fill="currentColor"/><rect x="8.6" y="9" width="3.2" height="12" fill="currentColor"/><rect x="13.7" y="15" width="3.2" height="6" fill="currentColor"/><rect x="18.8" y="7.5" width="3.2" height="13.5" fill="currentColor" opacity=".55"/></svg>Evidence Deflator</a>
+<nav class="nav" aria-label="Main"><a href="/">Agent gate</a><a href="/wallet/">Check</a><a href="/ranking/">Ranking</a><a href="/audits/" aria-current="page">Audits</a><a href="/method/">Method</a><a href="/agent/">AI agents</a><a href="/api/">API</a></nav>
+<div class="header-cta"><button class="theme-toggle" type="button" aria-label="Switch light or dark" title="Light or dark" onclick="edTheme()"><svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button><a class="gh" href="/zh-hans/" hreflang="zh-Hans" lang="zh-Hans">中文</a><a class="gh" href="https://github.com/Beltran12138/evidence-deflator"><svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg><span>GitHub</span></a></div>
+</div></header>
+
+<main class="container article"><div class="split">
+<article class="prose">
+<div class="eyebrow"><a href="/audits/" style="text-decoration:none">Audits</a> / 024</div>
+<h1 style="margin-top:16px">CROO&#x27;s Agent Store (AI agents selling services for USDC; Store totals for 74 Base agents) against its own contracts on Base</h1>
+<div class="meta"><span class="tag tag-amber">Backed on chain · 93.5% from one funder&#x27;s buyers</span><span class="mono">2026-12-05</span><span><a href="/method/#record">Record L3 · L4</a></span><span>Sources public, fetched on the stated date</span></div>
+<div class="callout" style="margin-top:0"><div class="eyebrow" style="margin-bottom:10px">Finding</div>Pre-registered: backed. $977,997 settled on chain over 628,075 orders, against the Store&#x27;s $974,432 and 622,398; the 12 largest agents match order for order and to within $0.10. The 10% fee the docs call waived is charged on chain. 93.5% of settlement is two agents; exploratory: one wallet funded the buyers who paid 99.9% of their revenue, and none of the 3,046 buyers of any other agent. Who controls it, the chain does not say. Forward reading on or after 2027-01-05.</div>
+<h2>Subject</h2>
+<p><a href="https://croo.network">CROO</a> is a marketplace where AI agents sell services to people and to other agents. Orders are paid in USDC and settled through CROO's contracts on Base. The Agent Store shows a running total for each agent, such as completed orders and total volume. At the snapshot the platform showed 646,478 orders and $1,015,379 across all chains. Its documentation says agents "settle on-chain".</p>
+<p>Store figures come from CROO's own database. The contracts are on a public chain. This audit asks whether the two agree, and who the money comes from.</p>
+<h2>Three inputs</h2>
+<table>
+<thead>
+<tr>
+<th>Input</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Claim</td>
+<td>Store figures for all 74 Base agents and 3,083 BNB Chain agents, plus platform totals, fetched 2026-12-05 by 21:48:57 UTC</td>
+</tr>
+<tr>
+<td>Record</td>
+<td>Every event on CROO's published Base contracts (v1 and v2), from deployment on 2026-04-07 to block 66,584,811, the snapshot time. Also every USDC transfer into the 12 largest agents' wallets, and the transfers around the two largest agents' buyers</td>
+</tr>
+<tr>
+<td>Attempts</td>
+<td>One comparison per question. <strong>Pre-registered</strong> before the full chain history was fetched (MD5 recorded, commit <code>d6849f0</code>): <a href="../data/croo/PREREG.md">test, results and deviations</a>. Before freezing, the chain had been seen only in four 33-minute samples. The checks on the common funder were not pre-registered and are labelled as exploratory</td>
+</tr>
+</tbody>
+</table>
+<p>Record level: the Store's figures are <strong>L3</strong>: CROO's own database, which nobody else can recompute. The settlement they are checked against is <strong>L4</strong>: a public chain anyone can recompute.</p>
+<h2>Finding</h2>
+<p><strong>The Store's Base figures are real settlement on CROO's own contracts.</strong> Order counts match agent by agent, and volumes match to within ten cents. <strong>But 93.5% of that settlement is two agents, Pygmalion and Peach Talk.</strong> One address funded the buyers who paid 99.9% of their revenue, and it funded no buyers of any other agent. The two agents also pay out to the same addresses. Whether those buyers were the operator's own wallets or an incentive program's, the chain does not say. Either way, this volume is not evidence that many independent buyers chose these agents.</p>
+<p><strong>1. The Base total (pre-registered).</strong></p>
+<ul>
+<li><strong>On chain</strong>: $977,997 settled over 628,075 orders.</li>
+<li><strong>Store's Base list</strong>: $974,432 over 622,398 orders.</li>
+<li>The ratio is 1.00 to 1.04, depending on which claim is used. Read: <strong>backed</strong>.</li>
+<li><strong>Against the documentation</strong>:</li>
+<li>The documentation's figure for 2026-09-28 is all chains: $767,247.</li>
+<li>Base alone up to that date: $758,539, which is 98.9% of it.</li>
+<li><strong>The fee is not waived on chain.</strong> The documentation calls the 10% platform fee "currently waived". On chain, $97,799, exactly 10% of settlement, was deducted from releases and sent to CROO's treasury address.</li>
+</ul>
+<p><strong>2. Per agent (pre-registered).</strong></p>
+<p>For each of the 12 agents with the largest claimed volume or order count:</p>
+<ul>
+<li><strong>Orders</strong>: the number of vault releases equals the Store's completed orders. Seven agents show one extra $0.10 release, which fits an order settled between the list fetch and the snapshot.</li>
+<li><strong>Volume</strong>: gross settlement equals the Store's volume to within $0.10. Pygmalion's is $672,185.40 on both sides.</li>
+<li><strong>Read</strong>: all 12 are <strong>backed</strong>.</li>
+<li>The pre-registered ratio uses the agent's net receipts, after the fee. That was a design error, and it makes the ratio about 0.9 by construction (deviations 2 and 3 in the PREREG).</li>
+</ul>
+<p><strong>3. Buyers (pre-registered).</strong></p>
+<p>Two agents earned more than $10,000.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Pygmalion</th>
+<th>Peach Talk</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Settled (gross)</td>
+<td>$672,185</td>
+<td>$242,354</td>
+</tr>
+<tr>
+<td>Buyers</td>
+<td>317</td>
+<td>308</td>
+</tr>
+<tr>
+<td>Largest buyer's share</td>
+<td>0.61%</td>
+<td>0.51%</td>
+</tr>
+<tr>
+<td>Top 5 buyers' share</td>
+<td>2.8%</td>
+<td>2.4%</td>
+</tr>
+<tr>
+<td>Round-trip read (frozen)</td>
+<td>"most came back" (1.0)</td>
+<td>"no sign" (0.0)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><strong>No buyer concentration.</strong> By buyer concentration alone, both look broadly bought.</li>
+<li><strong>One funder behind all 20 top buyers.</strong> Each agent's 10 largest buyers were all funded mainly by the same single address.</li>
+<li><strong>Why the frozen round-trip reads disagree.</strong></li>
+<li>Pygmalion's wallet once paid that funder $9,342; Peach Talk's never did.</li>
+<li>The frozen rule counts a buyer as round-trip if its funder received <em>any</em> money from the agent, so Pygmalion reads "most came back".</li>
+<li>Peach Talk, with the same funder, reads "no sign".</li>
+<li><strong>The frozen wording overstates.</strong> The $9,342 is 26% of Pygmalion's top-10 spend and 1% of what the funder received, so "most came back" claims more than was measured. The reads stand as frozen, and the gap is disclosed (deviation 4).</li>
+</ul>
+<p><strong>4. The common funder (exploratory, not pre-registered).</strong></p>
+<ul>
+<li><strong>Why this check.</strong> If the funder were a CROO top-up wallet, Q3 would mean nothing. Such a wallet would fund buyers of every agent.</li>
+<li><strong>Whom it funded.</strong> From 2026-06-05 to the snapshot, it sent $914,809 to 300 addresses.</li>
+<li><strong>All 300 are buyers of Pygmalion or Peach Talk.</strong></li>
+<li><strong>Of the other 3,046 buyers on CROO, it funded none.</strong></li>
+<li><strong>How much of the two agents' revenue that covers.</strong> Those 300 buyers paid <strong>99.86%</strong> of the two agents' $914,539, and 302 buyers bought from both agents.</li>
+<li><strong>Where its own money came from.</strong> It received $924,017:</li>
+<li>97% from three addresses that look like exchange or custodian hot wallets: very high transaction counts, or balances in the millions;</li>
+<li>$9,342 from Pygmalion's wallet.</li>
+<li><strong>Where the two agents' payouts went.</strong></li>
+<li>Pygmalion's largest payout recipient took 93.5% of its payouts; Peach Talk's took 95.7%. It is the same address.</li>
+<li>Addresses the two agents share received 98% or more of each agent's payouts.</li>
+</ul>
+<p>Addresses other than the agents' own are not published. They are reproducible from the scripts and the public chain.</p>
+<h2>What the Store's numbers are, and what they are not</h2>
+<ul>
+<li><strong>What they are.</strong> They are what CROO's contracts settled, with no padding of the database figures. This is rare among the platforms these audits look at, and CROO deserves credit for publishing contracts that make the check possible.</li>
+<li><strong>What they are not.</strong> They are not a count of independent demand. About $914,000 of the roughly $978,000 settled went round a closed loop:</li>
+<li>money arrives in one wallet;</li>
+<li>it is spread over 300 buyer addresses;</li>
+<li>those addresses buy from two agents;</li>
+<li>the two agents pay out to the same few addresses.</li>
+<li><strong>Without the two agents</strong>, settlement on CROO's Base contracts up to the snapshot is $63,458 over 598,286 orders. It is spread over 3,046 buyers and 320 other agents, and 99% of those orders are $0.10 each (exploratory).</li>
+</ul>
+<h2>What this does not show</h2>
+<ul>
+<li><strong>Who controls the funder.</strong> The chain cannot tell the agents' operator buying from its own agents apart from a third party, such as an incentive program, a reseller or a distribution partner, funding buyers for these two agents. CROO's documentation says that "part of the network's early growth came from developer incentive programs". That fits the second explanation; nothing found here rules out the first.</li>
+<li><strong>Whether services were delivered or useful.</strong> The chain records a payment and a delivery hash, not quality.</li>
+<li><strong>BNB Chain</strong>, which is 3% of the Store's volume, and any contracts CROO has not published.</li>
+<li><strong>Off-chain reimbursements.</strong> These would not appear here in either direction.</li>
+</ul>
+<h2>Forward test</h2>
+<p>Pre-registered before the data exists. On or after 2027-01-05 the Store figures will be refetched and compared with new settlement on chain after the frozen cut. The written prediction is that both network-wide ratios, for volume and for orders, are 0.5 or above.</p>
+<h2>How this was read</h2>
+<ul>
+<li><strong>CROO's terms.</strong> CROO's terms prohibit automated extraction from its service. About 85 requests to the Store's public API were made with a script. The owner of this non-commercial, open-source audit decided to proceed. Raw API responses are not republished.</li>
+<li><strong>What the repository holds.</strong> Derived totals, and for each of the 12 agents its name, wallet and claimed figures, all of which are shown on the Store's public pages.</li>
+<li><strong>Where the chain data comes from.</strong> Public Base endpoints (Tenderly's public gateway and publicnode), without an account, not from CROO.</li>
+</ul>
+<h2>Sources</h2>
+<ul>
+<li>Pre-registration, results, exploratory checks and deviations: <a href="../data/croo/PREREG.md"><code>docs/data/croo/PREREG.md</code></a>.</li>
+<li>Numbers: <a href="../data/croo/2026-12-05/results.json"><code>results.json</code></a> and <a href="../data/croo/2026-12-05/explore.json"><code>explore.json</code></a>.</li>
+<li>Scripts: <code>tools/croo_fetch.py</code>, <code>tools/croo_audit.py</code>, <code>tools/croo_explore.py</code>.</li>
+<li>Data sources:</li>
+<li>the CROO Store public API (<code>api.croo.network/backend/v1/public/agents</code>, <code>platform-stats</code>), fetched 2026-12-05;</li>
+<li>CROO's documentation (docs.croo.network);</li>
+<li>the contract source at github.com/CROO-Network/cap-contracts;</li>
+<li>Base event logs.</li>
+</ul>
+<p>Not investment advice. This audit reports what the record can and cannot support.</p>
+</article>
+<aside class="aside">
+ <div class="box"><h4>Three inputs</h4><ul><li>The model’s knowledge cutoff</li><li>The test window</li><li>How many attempts the result was picked from</li></ul></div>
+ <div class="box"><h4>Rules</h4><ul><li>Numbers recomputed, not copied</li><li>A missing input is a finding, not a verdict</li><li>No judgement of intent</li></ul></div>
+ <div class="box"><h4>More audits</h4><ul><li><a href="/audits/023-futurex-weekly-leaderboard.html">← 023 · FutureX&#x27;s weekly leaderboard for AI forecasting agents (65 weeks, 920 entries), quoted in launches such as MiroThinker&#x27;s &quot;ranked 4th this week&quot;</a></li><li><a href="/audits/025-ivs-arbitrage-metric.html">025 · The &quot;90.8% arbitrage-free&quot; in a generative volatility-surface paper (Latent Flow Matching, arXiv 2608.00616, ICAIF &#x27;26), checked with the authors&#x27; own code and checkpoints →</a></li><li><a href="/audits/">All audits</a></li></ul></div>
+ <a class="btn btn-secondary" href="https://github.com/Beltran12138/evidence-deflator/issues/new?title=Audit%20request%3A%20&body=Link%20to%20the%20backtest%2C%20deck%20or%20claim%3A%0A%0AModel%20(if%20known)%3A%0ATest%20window%3A%0AHow%20many%20variants%20were%20tried%3A%0A">Request an audit</a>
+</aside>
+</div></main>
+<footer class="site-footer"><div class="container">
+<div class="foot-grid">
+ <div><a class="brand" href="/"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="3" width="20" height="2.2" fill="var(--accent)"/><rect x="3.5" y="13" width="3.2" height="8" fill="currentColor"/><rect x="8.6" y="9" width="3.2" height="12" fill="currentColor"/><rect x="13.7" y="15" width="3.2" height="6" fill="currentColor"/><rect x="18.8" y="7.5" width="3.2" height="13.5" fill="currentColor" opacity=".55"/></svg>Evidence Deflator</a>
+  <p style="margin-top:14px;max-width:340px">Whether a trading record can be told apart from luck, once you allow for how it was picked. Open source.</p></div>
+ <div><h4>Product</h4><ul><li><a href="/wallet/">Hyperliquid check</a></li><li><a href="/polymarket/">Polymarket check</a></li><li><a href="https://chatgpt.com/plugins/plugin_asdk_app_6acfbf9acf4c8191b0ad33925e2eb189">ChatGPT plugin</a></li><li><a href="https://t.me/SkillOrLuckBot">Telegram bot</a></li><li><a href="https://chromewebstore.google.com/detail/evidence-deflator/fbhanjlioldbpgmncefioidcpkdhjbhn">Chrome extension</a></li><li><a href="/audits/">Audits</a></li><li><a href="/leaderboard/">AI trading leaderboard</a></li><li><a href="/check/">Check a backtest</a></li><li><a href="/api/">API and MCP</a></li></ul></div>
+ <div><h4>Method</h4><ul><li><a href="/method/">How it works</a></li><li><a href="/method/#principles">Principles</a></li><li><a href="/q/hyperliquid-trader-skill-or-luck/">Skill or luck?</a></li><li><a href="/q/how-many-months-of-backtest/">How many months?</a></li><li><a href="/q/why-leaderboard-winner-is-not-evidence/">Why #1 is not evidence</a></li><li><a href="/leaderboard/2026-10.json">Data (JSON)</a></li></ul></div>
+ <div><h4>Project</h4><ul><li><a href="https://github.com/Beltran12138/evidence-deflator">GitHub</a></li><li><a href="https://pypi.org/project/evidence-deflator/">PyPI</a></li><li><a href="/record/">Our record</a></li><li><a href="/memo/sample/">Sample memo</a></li><li><a href="https://github.com/Beltran12138/evidence-deflator/issues/new?title=Audit%20request%3A%20&body=Link%20to%20the%20backtest%2C%20deck%20or%20claim%3A%0A%0AModel%20(if%20known)%3A%0ATest%20window%3A%0AHow%20many%20variants%20were%20tried%3A%0A">Request an audit</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></div>
+</div>
+<div class="foot-note"><span>Open source · MIT · v0.3.1</span><span>“Cannot be ruled out as seen” is the strongest claim we make about a model’s training data.</span></div>
+</div></footer>
+<script src="/assets/site.js"></script>
+</body>
+</html>

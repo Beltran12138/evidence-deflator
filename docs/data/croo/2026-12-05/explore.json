@@ -1,0 +1,101 @@
+{
+ "range": "v2 vault deployment (block 46,331,332) to the cut (66,584,811)",
+ "F": {
+  "identified_as": "largest funder of all 10 top buyers of each Q3 agent",
+  "kind": "eoa",
+  "code_bytes": 0,
+  "nonce": 29889,
+  "usdc_balance_now": 3853,
+  "paid_out_usd": 914808.9,
+  "paid_out_transfers": 29319,
+  "recipients": 300,
+  "zero_value_transfers_excluded": 6915,
+  "recipients_by_kind": {
+   "agent_buyer_pygmalion_or_peach_only": {
+    "recipients": 300,
+    "usd": 914808.9000000003
+   }
+  },
+  "received_usd": 924017.270456,
+  "received_transfers": 201,
+  "first_block_out": 46940891,
+  "last_block_out": 66574663
+ },
+ "buyers": {
+  "pygmalion_or_peach": 323,
+  "pygmalion_or_peach_funded_by_F": 300,
+  "other_agents": 3046,
+  "other_agents_funded_by_F": 0,
+  "shared_between_pygmalion_and_peach": 302
+ },
+ "per_agent": {
+  "Pygmalion": {
+   "settled_gross": 672185.4,
+   "buyers": 317,
+   "buyers_funded_by_F": 300,
+   "share_paid_by_F_funded_buyers": 0.9981695526264034
+  },
+  "Peach Talk": {
+   "settled_gross": 242354.0,
+   "buyers": 308,
+   "buyers_funded_by_F": 300,
+   "share_paid_by_F_funded_buyers": 0.9996946615281778
+  }
+ },
+ "pygmalion_plus_peach_share_of_network_settled": 0.9351146680124623,
+ "pygmalion_plus_peach_settled_share_paid_by_F_funded_buyers": 0.9985737082513886,
+ "sources_of_F": [
+  {
+   "who": "dust senders (under $1 each in total)",
+   "senders": 83,
+   "usd": 0.0049,
+   "transfers": 120
+  },
+  {
+   "usd": 697012.38,
+   "transfers": 59,
+   "kind": "eoa",
+   "code_bytes": 0,
+   "nonce": 2705333,
+   "usdc_balance_now": 0
+  },
+  {
+   "usd": 191916.46,
+   "transfers": 18,
+   "kind": "eoa",
+   "code_bytes": 0,
+   "nonce": 122283,
+   "usdc_balance_now": 1919329
+  },
+  {
+   "usd": 25746.42,
+   "transfers": 3,
+   "kind": "contract",
+   "code_bytes": 209,
+   "nonce": 1,
+   "usdc_balance_now": 10050454
+  },
+  {
+   "usd": 9342.0,
+   "transfers": 1,
+   "who": "Pygmalion's wallet"
+  }
+ ],
+ "payouts": {
+  "Pygmalion": {
+   "paid_out": 602833.852227,
+   "recipients": 8,
+   "largest_recipient_share": 0.9350996264020893,
+   "share_to_recipients_shared_with_other_agent": 0.984055142284245,
+   "paid_to_F": 9342.0
+  },
+  "Peach Talk": {
+   "paid_out": 217939.792321,
+   "recipients": 7,
+   "largest_recipient_share": 0.9565337645772951,
+   "share_to_recipients_shared_with_other_agent": 0.9986234730390211,
+   "paid_to_F": 0.0
+  }
+ },
+ "largest_payout_recipient_is_the_same_address": true
+}
