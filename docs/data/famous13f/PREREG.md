@@ -152,3 +152,116 @@ Read: if at least 6 of the 8 have tracking error below 4% a year and |t| < 2 →
 - **Delisted stocks.** A ticker Yahoo no longer prices drops out of a clone. Coverage shows how much this matters for each clone.
 - **Fees and trading costs.** Clone returns are before any costs. The ETFs' returns are after their own fees, which favours the clones.
 - **Two names in the article that do not resolve to one filer.** "老虎基金" is taken as Tiger Global, and "大卫" as David Tepper. Both are disclosed above.
+
+## Results
+
+Written 2026-12-13 after Q1–Q4 were run on the frozen cut. Everything above this heading is unchanged since the freeze (commit `5b3711b`, MD5 `acbbb02550f27892d4dceefc97fd5fba`). Numbers: [`2026-12-13/results.json`](2026-12-13/results.json), plus [`2026-12-13/price_coverage.json`](2026-12-13/price_coverage.json) for the share of each clone's top 50 that Yahoo prices. Scripts: `tools/famous13f_fetch.py` and `tools/famous13f_audit.py`, both written after the freeze. Raw responses (2,777 files) are in `~/dc-data/famous13f/2026-12-13/raw/` with an MD5 manifest (`MANIFEST.md5`, MD5 `2855625f285191ef306ff7d634f8b870`).
+
+### Data
+
+- **13F filings**: 834 13F-HRs for the 23 filers, from 13f.info. Each filing's quarter, filing date and EDGAR accession number are in [`2026-12-13/filings.json`](2026-12-13/filings.json), so any of them can be checked on EDGAR.
+- **Quarters with no original 13F-HR at the source.** For some quarters 13f.info lists only an amendment (a RESTATEMENT, or NEW HOLDINGS). It appears to show only the latest version of a restated quarter: FMR restated 15 quarters (2022Q1 to 2025Q1) on 2026-11-05, and only those restatements are listed. Following the frozen rule (amendments are not used), these quarters are skipped and the clone keeps the previous holdings (Deviation 2).
+  - Active managers: Berkshire 2023Q3; H&H 2024Q4; Point72 2022Q4, 2024Q2, 2025Q1; Renaissance 2018Q2; Oaktree six quarters; Himalaya 2025Q4; Baillie Gifford 2022Q4; Oriental Harbor 2025Q2; Scion 2023Q4.
+  - Giants: Vanguard 5, BlackRock 1, Invesco 1, JPMorgan 11, Schwab 3, FMR 16, Morgan Stanley 18, BNY Mellon 2.
+- **Quarters with no filing at all**:
+  - Scion filed no 13F from 2016Q4 to 2018Q3 (under the $100 million threshold) and none after 2025Q3; its clone holds the 2016Q3 holdings until 2019-02 and the 2025Q3 holdings until the cut.
+  - Himalaya filed none from 2018Q4 to 2019Q3.
+  - Vanguard's latest 13F-HR on 13f.info is for 2025Q4; its clone holds those holdings to the cut.
+  - Oaktree's 2026Q3 13F-HR is not on 13f.info.
+- **Prices**: Yahoo charts for 1,904 tickers (1,906 symbols, two pairs of which share a file name after cleaning). 500 have no prices in the window: 454 return 404 and 46 return an empty series, mostly delisted or acquired companies. Three that first failed on proxy errors were refetched and returned 404.
+- **KRUZ is now GOP.** Yahoo returns 404 for KRUZ. The issuer's home page (archived copy at web.archive.org, saved with the raw data) says "As of 03.21.2025, KRUZ changed its ticker to GOP". Yahoo's GOP series starts on 2023-02-07, KRUZ's first trading day, so GOP's series is used for KRUZ (Deviation 1).
+- **Coverage.** Two figures per clone, averaged over its rebalances:
+  - the share of the filing's long, non-option reported value the clone holds (the pre-registered figure): 0.28 to 1.00 for the active managers, 0.32 to 0.44 for the giants. It is low where a book has many positions beyond the top 50;
+  - the share of the top 50's value Yahoo prices: 0.67 (Soros) to 1.00 for the active managers, 0.98 to 1.00 for the giants. The largest gaps are Liberty Broadband (LBRDK) in Soros's clone (up to 37% of it), SINA in Himalaya's in 2017 (100% for one quarter, as its only holding), and Tribune (TRCO) and others in Oaktree's in 2016–2017.
+
+### Q1 · congress ETFs
+
+199 weeks, 2023-02-17 to 2026-12-11. Bar for the better of two: 2.28.
+
+| | NANC (Democrats) | KRUZ / GOP (Republicans) |
+|---|---|---|
+| Annualized return | 18.0% | 13.3% |
+| SPY over the same weeks | 16.9% | 16.9% |
+| t of excess over SPY | **0.60** | **−0.75** |
+| IR | 0.31 | −0.39 |
+| Beta to SPY | 1.11 | 0.88 |
+| CAPM alpha t | −0.26 | −0.26 |
+| Tracking error | 4.5% | 8.0% |
+| t of excess over QQQ (22.5% a year) | −1.30 | −1.31 |
+
+- **Reads**:
+  - NANC: **"ahead of the S&P 500 so far, by too little or for too short a time to tell from luck."** At its IR, reaching 2.28 would take about 669 months (56 years).
+  - KRUZ: **"has not beaten the S&P 500."**
+- **Secondary**: both CAPM alpha t are below zero. NANC's lead over SPY is no more than its beta of 1.11 predicts in a rising market. Both trail QQQ.
+- **Prediction** (neither reaches 2.28, and neither has an alpha t of 2 or more): **held.**
+
+### Q2 · 13F clones of famous managers
+
+All 15 have at least 8 quarters, so N = 15 and **bar(15) = 2.96**.
+
+| Manager | Rebalances | Weeks | Clone a year | SPY a year | t | IR | Beta | Alpha t | Top-50 coverage | Wait cost a year |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Oaktree (Howard Marks) | 37 | 564 | 24.9% | 14.6% | **1.95** | 0.59 | 0.97 | 2.04 | 0.57 | +2.3 pp |
+| H&H (Duan Yongping) | 31 | 401 | 23.4% | 13.9% | **1.80** | 0.65 | 0.96 | 1.92 | 1.00 | −3.1 pp |
+| Scion (Michael Burry) | 31 | 564 | 25.5% | 14.6% | 1.16 | 0.35 | 0.69 | 1.38 | 0.81 | +4.0 pp |
+| Baillie Gifford | 43 | 565 | 16.7% | 14.8% | 0.73 | 0.22 | 1.24 | −0.04 | 0.79 | +2.6 pp |
+| Tiger Global | 44 | 564 | 15.1% | 14.6% | 0.51 | 0.16 | 1.26 | −0.25 | 0.90 | +0.8 pp |
+| Appaloosa (David Tepper) | 43 | 551 | 14.8% | 14.1% | 0.46 | 0.14 | 1.14 | −0.06 | 0.89 | −2.3 pp |
+| Renaissance | 43 | 565 | 15.4% | 14.8% | 0.28 | 0.08 | 0.95 | 0.55 | 0.28 | −3.3 pp |
+| Point72 (Steven Cohen) | 41 | 564 | 14.5% | 14.6% | 0.22 | 0.07 | 1.09 | −0.39 | 0.32 | −1.3 pp |
+| Himalaya (Li Lu) | 35 | 495 | 11.5% | 13.6% | 0.08 | 0.03 | 1.19 | −0.37 | 0.90 | −1.9 pp |
+| Berkshire Hathaway | 43 | 564 | 12.7% | 14.6% | −0.46 | −0.14 | 1.01 | −0.54 | 0.98 | −0.0 pp |
+| Oriental Harbor (Dan Bin) | 8 | 105 | −3.1% | 8.9% | −0.46 | −0.32 | 1.88 | −1.37 | 0.96 | −0.3 pp |
+| Greenwoods | 23 | 290 | 0.1% | 11.4% | −0.53 | −0.22 | 1.11 | −0.64 | 1.00 | −2.0 pp |
+| HHLR (Hillhouse) | 32 | 408 | 1.9% | 14.3% | −0.71 | −0.25 | 0.97 | −0.66 | 0.92 | −2.9 pp |
+| Soros | 44 | 564 | 6.6% | 14.6% | −1.52 | −0.46 | 1.15 | −2.12 | 0.42 | +1.4 pp |
+| Bridgewater (Ray Dalio) | 44 | 565 | 10.5% | 14.8% | −1.73 | −0.53 | 0.83 | −0.69 | 0.75 | −0.8 pp |
+
+("Top-50 coverage" here is the pre-registered share of long, non-option value held. SPY's return differs by row because records start on different dates.)
+
+- **Read: "no clone of a famous manager's 13F beat the S&P 500 by more than picking the best of 15 allows."** The highest t is Oaktree's 1.95.
+- **Also**: 0 of 15 have t ≥ 2.00, 9 of 15 have t > 0, and the median IR is **0.07**.
+- **At their IRs**, Oaktree's clone would need about 300 months (25 years) to reach 2.96, and H&H's about 251 months (21 years).
+- **Scion's clone** has a tracking error of 70% a year. It held one stock in two quarters (GEO in 2022, Estée Lauder in 2025), and its largest week is +196% (2021-01-29, GameStop). Its t is therefore close to uninformative either way.
+- **The wait for the filing**: median **−0.85 points a year**; 10 of 15 are negative, meaning the clone bought on the filing date did worse than the same holdings bought at the quarter's end. The spread is wide, from −3.3 to +4.0 points.
+- **Prediction** (no clone reaches bar(15), and the median IR is between −0.3 and +0.3): **held.**
+
+### Q3 · giant asset managers (control)
+
+| Manager | t | Tracking error | Beta | Top-50 coverage |
+|---|---|---|---|---|
+| Schwab (CSIM) | 0.46 | 3.1% | 0.94 | 0.41 |
+| JPMorgan Chase | −0.22 | 3.5% | 0.96 | 0.41 |
+| BNY Mellon | 1.22 | 3.8% | 1.01 | 0.41 |
+| Vanguard | 1.01 | 4.1% | 1.00 | 0.40 |
+| BlackRock | 0.59 | 4.3% | 1.01 | 0.41 |
+| Morgan Stanley | 0.11 | 4.8% | 1.01 | 0.36 |
+| Invesco | −0.03 | 5.2% | 1.06 | 0.32 |
+| FMR (Fidelity) | **2.10** | 7.6% | 1.13 | 0.44 |
+
+- **The frozen read requires 6 of 8 with tracking error below 4% and |t| < 2. Only 3 qualify, so the read is not made**, and the numbers stand without it.
+- **Prediction** (the read holds): **failed.**
+- What the numbers do show:
+  - Seven of the eight have |t| < 2 and beta between 0.94 and 1.06.
+  - The exception is FMR, whose clone beat SPY with t = 2.10. That is below bar(8) = 2.77, the bar had the eight been searched for a winner, which this question did not do.
+  - The 4% threshold was set without checking what tracking error the top-50 rule alone produces. These clones hold about 40% of each giant's book, all of it mega-caps, so some tracking error comes from the rule rather than the manager. This is an inference and is not tested here.
+
+### Q4 · options in Scion's 13F
+
+- **Filing**: Scion's 13F-HR for Q3 2025, filed 2025-11-03 (accession 0001649339-25-000007), 8 rows.
+- **Puts**: **79.5%** of total reported value:
+  - Palantir puts: $912.1 million, on 5,000,000 shares;
+  - Nvidia puts: $186.6 million, on 1,000,000 shares.
+- **Calls**: 15.5% (Pfizer and Halliburton).
+- **What the value means.** $912.1 million over 5,000,000 shares is $182.42 a share, roughly Palantir's price at the quarter's end. The value is the underlying shares, not the options.
+- **The rule.** The SEC's Form 13F FAQ, Question 44, in the archived copy at web.archive.org (snapshot 2025-12-23), says "most of the column entries for an option refer to the underlying security, rather than to the option itself". The value column is one of those entries.
+- **Read: "the headline share is the value of the shares underlying the puts; the filing does not show the premium paid, which is the money at risk."**
+
+### Deviations
+
+1. **KRUZ's prices come from GOP.** The fund changed its ticker on 2025-03-21. The audit script maps KRUZ to GOP; the issuer's notice is quoted under Data. The frozen question names KRUZ, and the series is the same fund's.
+2. **Quarters listed only as amendments are skipped.** The frozen rule uses the first 13F-HR for each quarter and no amendments. For the quarters listed under Data, 13f.info shows only an amendment, so there is no original to use, and the clone keeps the previous holdings. Taking the restatement at its filing date would have been an alternative; it was not run. It is unlikely to change any Q2 read: the highest t is 1.95 against a bar of 2.96, and the two closest clones miss one quarter (H&H) and seven (Oaktree). It could move Q3, where JPMorgan, FMR and Morgan Stanley miss 11 to 18 quarters, but Q3's read already fails on tracking error at Vanguard and BlackRock, which miss eight quarters and one.
+3. **Stale holdings.** Where a filer stopped filing (Scion after 2025Q3) or the source ends early (Vanguard after 2025Q4, Oaktree after 2026Q2), the clone holds the last holdings to the cut, as the frozen rule ("hold until the next rebalance") implies. The same applies to filing gaps (Scion 2016–2019, Himalaya 2018–2019).
+4. **Ticker mapping.** 13f.info attaches a current ticker to each CUSIP. A company that later took a ticker an old holding used could be priced in its place, but only if it was already trading at the time; otherwise the ticker has no price and is dropped. This was not checked row by row.
+5. **Delisted companies drop out.** As the file foresaw, acquired and bankrupt companies are missing. In the largest cases (Soros, Oaktree, Himalaya) up to a third of the top 50 is unpriced in some quarters. Acquisitions usually end with a premium and bankruptcies with a loss, so the direction of the bias is not known.
+6. **Local freeze only.** This file was committed locally with its MD5 recorded before any return series was fetched. It was not published before the results were computed.
