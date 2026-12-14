@@ -172,6 +172,7 @@ AUDIT_TAGS = {  # short status shown in lists; the finding text comes from audit
     "024": ("Backed on chain · 93.5% from one funder's buyers", "amber"),
     "025": ("Metric passes a planted 235 bp arbitrage", "red"),
     "026": ("0 of 15 famous 13F clones clear the bar", "red"),
+    "027": ("3 famous wallets, none beyond luck", "red"),
 }
 
 
@@ -1166,6 +1167,7 @@ WALLET_T_EN = {
     "notes": {"no_losing_week": "No losing week in the record. Consistent with market making, funding carry or selling tail risk; t measures consistency, not the size of a loss that has not happened yet.",
               "one_week_majority": "One week produced more than half of all the gains. The record rests mostly on that week.",
               "pnl_outside_record": "Most of the all-time PnL was booked in periods that started with under $1,000 in the account, so it cannot be turned into a return. The verdict covers only the weeks that can be measured.",
+              "loss_beyond_balance": "In at least one week the account lost more than it held at the start of that week, which is only possible if money was added during the week. Weeks like that swing far past 100% and dominate the spread, so t can stay near zero even when most of the money is gone. Read the PnL in dollars as well as the verdict.",
               "short_vol_shape": "Mostly winning weeks with a negatively skewed record: many small gains and a few large losses. This is the shape of selling volatility or averaging down into losing positions. t rewards the steady weeks and can rate a record like this as strong until the large loss arrives; read the deepest drawdown below before the verdict."},
     "wnote": "History from {start}. Read {now} UTC from api.hyperliquid.xyz.",
     "dd": {"shape": " Weeks with a gain: {up}%. Skew of weekly returns: {sk} (below −1 with mostly winning weeks means rare large losses).",

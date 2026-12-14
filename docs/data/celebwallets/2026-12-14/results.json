@@ -1,0 +1,180 @@
+{
+ "picked_from": 3,
+ "bar": 2.43,
+ "wallets": [
+  {
+   "person": "Flood",
+   "x": "ThinkingUSD",
+   "address": "0xda744273f80b22412417f7cfe0503f3d721f987d",
+   "rule": "1: posted the address",
+   "evidence": {
+    "tweets": [
+     {
+      "id": "2121838839765635395",
+      "created_at": "2026-11-15T05:32:55.000Z",
+      "text": "@skytsuETH @notthreadguy https://t.co/7ieYqtjvsR\n\nJust search Flood",
+      "urls": [
+       "https://hyperdash.com/address/0xda744273f80b22412417f7cfe0503f3d721f987d"
+      ]
+     }
+    ]
+   },
+   "check": {
+    "address": "0xda744273f80b22412417f7cfe0503f3d721f987d",
+    "weeks": 57.6,
+    "intervals": 57,
+    "sharpe": 0.359,
+    "t_student": 0.378,
+    "dof": 55.7,
+    "t": 0.376,
+    "verdict": "luck",
+    "bar": 2.43,
+    "clears_bar": false,
+    "bar_rule": "best of 3: t >= 2.43",
+    "picked_from": 3,
+    "months_more_to_clear": 536.5,
+    "luck_one_in": 1.4,
+    "t_btc": null,
+    "beta_btc": null,
+    "n_btc": 0,
+    "flags": [],
+    "drawdown": {
+     "now": 0.3113,
+     "weeks_below": 5.6,
+     "deepest": 0.6576,
+     "share_if_real": 0.6577
+    },
+    "history_from": "2025-11-05",
+    "history_to": "2026-12-14"
+   },
+   "descriptive": {
+    "all_time_pnl_usd": 2785496.11,
+    "peak_pnl_usd": 4636352.64,
+    "weeks_beyond_100pct": 0,
+    "worst_week": -0.2987,
+    "best_week": 0.1429,
+    "top3_variance_share": 0.474
+   }
+  },
+  {
+   "person": "James Wynn",
+   "x": "JamesWynnReal",
+   "address": "0x5078c2fbea2b2ad61bc840bc023e35fce56bedb6",
+   "rule": "3: promotes referral code WYNN, which this address owns",
+   "evidence": {
+    "tweets": [
+     {
+      "id": "2069355742260273331",
+      "created_at": "2026-06-23T09:43:50.000Z",
+      "text": "shortmaxxing 😅\n \nhttps://t.co/jKVbmUtPbu (join now)\n \nbonus: guess the PNL of this trade now to the nearest  $10K and i’ll send $10K to your HyperLiquid account\n \n-  WYNN https://t.co/R2rNtXWlFX",
+      "urls": [
+       "http://app.hyperliquid.xyz/join/WYNN"
+      ]
+     }
+    ],
+    "referral_code_owned": "WYNN"
+   },
+   "check": {
+    "address": "0x5078c2fbea2b2ad61bc840bc023e35fce56bedb6",
+    "weeks": 52.9,
+    "intervals": 53,
+    "sharpe": 0.112,
+    "t_student": 0.113,
+    "dof": 52.0,
+    "t": 0.113,
+    "verdict": "luck",
+    "bar": 2.43,
+    "clears_bar": false,
+    "bar_rule": "best of 3: t >= 2.43",
+    "picked_from": 3,
+    "months_more_to_clear": 5636.6,
+    "luck_one_in": 1.2,
+    "t_btc": null,
+    "beta_btc": null,
+    "n_btc": 0,
+    "flags": [
+     "loss_beyond_balance"
+    ],
+    "drawdown": {
+     "now": 7.0066,
+     "weeks_below": 17.9,
+     "deepest": 8.0539,
+     "share_if_real": 0.8559
+    },
+    "history_from": "2025-03-19",
+    "history_to": "2026-12-14"
+   },
+   "descriptive": {
+    "all_time_pnl_usd": -22085128.57,
+    "peak_pnl_usd": 76490693.04,
+    "weeks_beyond_100pct": 18,
+    "worst_week": -3.2536,
+    "best_week": 5.8921,
+    "top3_variance_share": 0.51
+   }
+  },
+  {
+   "person": "Machi Big Brother",
+   "x": "machibigbrother",
+   "address": "0x020ca66c30bec2c4fe3861a94e4db4a498a35872",
+   "rule": "2: names Machibigbrother.eth, which resolves both ways to this address",
+   "evidence": {
+    "tweets": [
+     {
+      "id": "1850406016183308454",
+      "created_at": "2024-10-27T05:15:47.000Z",
+      "text": "@DegenApeDev @ethcoinorg Machibigbrother.eth",
+      "urls": []
+     },
+     {
+      "id": "1730748533903642658",
+      "created_at": "2023-12-02T00:39:40.000Z",
+      "text": "@jd842842 @majeswei Go to https://t.co/CwH6h5pgV3 website. Click on delegate. Find Machibigbrother.eth and delegate your votes.",
+      "urls": [
+       "http://apecoin.com"
+      ]
+     }
+    ],
+    "ens": "machibigbrother.eth"
+   },
+   "check": {
+    "address": "0x020ca66c30bec2c4fe3861a94e4db4a498a35872",
+    "weeks": 77.0,
+    "intervals": 77,
+    "sharpe": -0.882,
+    "t_student": -1.074,
+    "dof": 76.0,
+    "t": -1.066,
+    "verdict": "luck",
+    "bar": 2.43,
+    "clears_bar": false,
+    "bar_rule": "best of 3: t >= 2.43",
+    "picked_from": 3,
+    "months_more_to_clear": null,
+    "luck_one_in": 1.0,
+    "t_btc": null,
+    "beta_btc": null,
+    "n_btc": 0,
+    "flags": [
+     "loss_beyond_balance"
+    ],
+    "drawdown": {
+     "now": 72.8761,
+     "weeks_below": 60.0,
+     "deepest": 110.5378,
+     "share_if_real": null
+    },
+    "history_from": "2025-05-21",
+    "history_to": "2026-12-14"
+   },
+   "descriptive": {
+    "all_time_pnl_usd": -37655821.47,
+    "peak_pnl_usd": 44843589.03,
+    "weeks_beyond_100pct": 28,
+    "worst_week": -52.0121,
+    "best_week": 26.7593,
+    "top3_variance_share": 0.906
+   }
+  }
+ ]
+}
