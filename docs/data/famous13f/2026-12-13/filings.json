@@ -1,0 +1,8457 @@
+{
+ "Berkshire Hathaway": {
+  "role": "active",
+  "filings": [
+   {
+    "quarter": [
+     2015,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2016-02-16",
+    "id": "000095012316015025",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2016,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2016-05-16",
+    "id": "000095012316017295",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2016,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2016-08-15",
+    "id": "000095012316020120",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2016,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2016-11-14",
+    "id": "000095012316022377",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2016,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2017-02-14",
+    "id": "000095012317002417",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2017,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2017-05-15",
+    "id": "000095012317005259",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2017,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2017-08-14",
+    "id": "000095012317007953",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2017,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2017-11-14",
+    "id": "000095012317010896",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2017,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2018-02-14",
+    "id": "000095012318002390",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2018,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2018-05-15",
+    "id": "000095012318005732",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2018,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2018-08-14",
+    "id": "000095012318008866",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2018,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2018-11-14",
+    "id": "000095012318011885",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2018,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2019-02-14",
+    "id": "000095012319002221",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2019,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2019-05-15",
+    "id": "000095012319005436",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2019,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2019-08-14",
+    "id": "000095012319008356",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2019,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2019-11-14",
+    "id": "000095012319011362",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2019,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2020-02-14",
+    "id": "000095012320002466",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2020,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2020-05-15",
+    "id": "000095012320005345",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2020,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2020-08-14",
+    "id": "000095012320009058",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2020,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2020-11-16",
+    "id": "000095012320012127",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2020,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2021-02-16",
+    "id": "000095012321002786",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2021,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2021-05-17",
+    "id": "000095012321007024",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2021,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2021-08-16",
+    "id": "000095012321011396",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2021,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2021-11-15",
+    "id": "000095012321015518",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2021,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2022-02-14",
+    "id": "000095012322002973",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2022,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2022-05-16",
+    "id": "000095012322006442",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2022,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2022-08-15",
+    "id": "000095012322009450",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2022,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2022-11-14",
+    "id": "000095012322012275",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2022,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2023-02-14",
+    "id": "000095012323002585",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2023,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2023-05-15",
+    "id": "000095012323005270",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2023,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2023-08-14",
+    "id": "000095012323008074",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2023,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2024-02-14",
+    "id": "000095012324002518",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2024,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2024-05-15",
+    "id": "000095012324005622",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2024,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2024-08-14",
+    "id": "000095012324008740",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2024,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2024-11-14",
+    "id": "000095012324011775",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2024,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2025-02-14",
+    "id": "000095012325002701",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2025,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2025-05-15",
+    "id": "000095012325005701",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2025,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2025-08-14",
+    "id": "000095012325008343",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2025,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2025-11-14",
+    "id": "000119312525282901",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2025,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2026-02-17",
+    "id": "000119312526054580",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2026,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2026-05-15",
+    "id": "000119312526226661",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2026,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2026-08-14",
+    "id": "000119312526352200",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   },
+   {
+    "quarter": [
+     2026,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2026-11-16",
+    "id": "000119312526463399",
+    "slug": "0001067983-berkshire-hathaway-inc"
+   }
+  ]
+ },
+ "H&H International (Duan Yongping)": {
+  "role": "active",
+  "filings": [
+   {
+    "quarter": [
+     2018,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2019-04-02",
+    "id": "000108514619001065",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2019-05-03",
+    "id": "000108514619001330",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2019-07-15",
+    "id": "000108514619001878",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2019-10-17",
+    "id": "000108514619002564",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2020-02-18",
+    "id": "000108514620000946",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2020-05-15",
+    "id": "000108514620001528",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2020-08-11",
+    "id": "000108514620002116",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2020-10-30",
+    "id": "000108514620002699",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2021-02-12",
+    "id": "000108514621000734",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2021-05-10",
+    "id": "000108514621001558",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2021-08-13",
+    "id": "000108514621002478",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2021-11-15",
+    "id": "000108514621003231",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2022-02-11",
+    "id": "000108514622000865",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2022-05-16",
+    "id": "000108514622002106",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2022-08-15",
+    "id": "000108514622003045",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2022-11-14",
+    "id": "000108514622004013",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2023-02-14",
+    "id": "000108514623001162",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2023-05-15",
+    "id": "000108514623002351",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2023-08-11",
+    "id": "000108514623003303",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2023-11-14",
+    "id": "000108514623004335",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2024-02-14",
+    "id": "000108514624001294",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2024-05-15",
+    "id": "000108514624002494",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2024-08-14",
+    "id": "000108514624003861",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2024-11-14",
+    "id": "000108514624005748",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2025-05-15",
+    "id": "000108514625003301",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2025-08-14",
+    "id": "000108514625005091",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2025-11-14",
+    "id": "000175976025000002",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2026-02-17",
+    "id": "000175976026000001",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2026,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2026-05-18",
+    "id": "000175976026000005",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2026,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2026-08-14",
+    "id": "000175976026000007",
+    "slug": "0001759760-h-h-international-investment-llc"
+   },
+   {
+    "quarter": [
+     2026,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2026-11-16",
+    "id": "000175976026000008",
+    "slug": "0001759760-h-h-international-investment-llc"
+   }
+  ]
+ },
+ "Point72 (Steven Cohen)": {
+  "role": "active",
+  "filings": [
+   {
+    "quarter": [
+     2015,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2016-02-16",
+    "id": "000114036116052682",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2016,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2016-05-16",
+    "id": "000114036116065794",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2016,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2016-08-15",
+    "id": "000114036116076744",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2016,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2016-11-14",
+    "id": "000114036116086415",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2016,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2017-02-14",
+    "id": "000114036117007203",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2017,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2017-05-15",
+    "id": "000114036117020662",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2017,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2017-08-14",
+    "id": "000114036117031978",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2017,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2017-11-14",
+    "id": "000114036117042859",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2017,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2018-02-14",
+    "id": "000114036118008003",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2018,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2018-05-15",
+    "id": "000114036118024031",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2018,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2018-08-14",
+    "id": "000156761918001136",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2018,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2018-11-14",
+    "id": "000156761918006319",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2018,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2019-02-14",
+    "id": "000156761919004304",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2019,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2019-05-15",
+    "id": "000156761919011223",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2019,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2019-08-14",
+    "id": "000156761919017031",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2019,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2019-11-15",
+    "id": "000156761919021647",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2019,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2020-02-14",
+    "id": "000156761920004063",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2020,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2020-05-15",
+    "id": "000156761920010539",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2020,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2020-08-14",
+    "id": "000156761920015541",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2020,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2020-11-16",
+    "id": "000156761920019914",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2020,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2021-02-16",
+    "id": "000156761921004055",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2021,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2021-05-17",
+    "id": "000156761921010571",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2021,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2021-08-16",
+    "id": "000156761921015931",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2021,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2021-11-15",
+    "id": "000156761921020492",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2021,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2022-02-14",
+    "id": "000156761922004419",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2022,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2022-05-16",
+    "id": "000156761922010947",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2022,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2022-08-15",
+    "id": "000156761922016266",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2022,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2022-11-14",
+    "id": "000156761922020123",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2023,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2023-05-15",
+    "id": "000090266423003097",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2023,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2023-08-14",
+    "id": "000090266423004424",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2023,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2023-11-14",
+    "id": "000090266423005512",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2023,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2024-02-14",
+    "id": "000090266424001726",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2024,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2024-05-15",
+    "id": "000090266424003628",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2024,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2024-11-14",
+    "id": "000090266424006620",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2024,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2025-02-14",
+    "id": "000090266425001050",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2025,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2025-08-14",
+    "id": "000090266425003670",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2025,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2025-11-14",
+    "id": "000090266425005042",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2025,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2026-02-17",
+    "id": "000090266426001100",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2026,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2026-05-15",
+    "id": "000091957426003476",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2026,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2026-08-14",
+    "id": "000091957426005520",
+    "slug": "0001603466-point72-asset-management-l-p"
+   },
+   {
+    "quarter": [
+     2026,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2026-11-16",
+    "id": "000091957426008126",
+    "slug": "0001603466-point72-asset-management-l-p"
+   }
+  ]
+ },
+ "Renaissance Technologies": {
+  "role": "active",
+  "filings": [
+   {
+    "quarter": [
+     2015,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2016-02-11",
+    "id": "000103738916000085",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2016,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2016-05-13",
+    "id": "000103738916000183",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2016,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2016-08-12",
+    "id": "000103738916000184",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2016,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2016-11-14",
+    "id": "000103738916000185",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2016,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2017-02-13",
+    "id": "000103738917000002",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2017,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2017-05-12",
+    "id": "000103738917000154",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2017,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2017-08-11",
+    "id": "000103738917000155",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2017,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2017-11-13",
+    "id": "000103738917000156",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2017,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2018-02-13",
+    "id": "000103738918000002",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2018,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2018-05-14",
+    "id": "000103738918000211",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2018,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2018-11-13",
+    "id": "000103738918000214",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2018,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2019-02-13",
+    "id": "000103738919000094",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2019-05-14",
+    "id": "000103738919000270",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2019-08-12",
+    "id": "000103738919000271",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2019-11-13",
+    "id": "000103738919000272",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2020-02-13",
+    "id": "000103738920000102",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2020-05-14",
+    "id": "000103738920000320",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2020-08-13",
+    "id": "000103738920000321",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2020-11-13",
+    "id": "000103738920000322",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2021-02-10",
+    "id": "000103738921000082",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2021-05-13",
+    "id": "000103738921000330",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2021-08-13",
+    "id": "000103738921000333",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2021-11-12",
+    "id": "000103738921000335",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2022-02-11",
+    "id": "000103738922000219",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2022-05-13",
+    "id": "000103738922000223",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2022-08-12",
+    "id": "000103738922000224",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2022-11-14",
+    "id": "000103738922000225",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2023-02-13",
+    "id": "000103738923000119",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2023-05-12",
+    "id": "000103738923000121",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2023-08-11",
+    "id": "000103738923000122",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2023-11-14",
+    "id": "000103738923000124",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2024-02-13",
+    "id": "000103738924000071",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2024-05-13",
+    "id": "000103738924000072",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2024-08-09",
+    "id": "000103738924000073",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2024-11-13",
+    "id": "000103738924000091",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2025-02-13",
+    "id": "000103738925000009",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2025-05-14",
+    "id": "000103738925000023",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2025-08-13",
+    "id": "000103738925000034",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2025-11-13",
+    "id": "000103738925000064",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2026-02-12",
+    "id": "000103738926000023",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2026,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2026-05-14",
+    "id": "000103738926000033",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2026,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2026-08-13",
+    "id": "000103738926000059",
+    "slug": "0001037389-renaissance-technologies-llc"
+   },
+   {
+    "quarter": [
+     2026,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2026-11-12",
+    "id": "000103738926000062",
+    "slug": "0001037389-renaissance-technologies-llc"
+   }
+  ]
+ },
+ "Oaktree (Howard Marks)": {
+  "role": "active",
+  "filings": [
+   {
+    "quarter": [
+     2015,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2016-02-12",
+    "id": "000094950916000010",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2016,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2016-05-16",
+    "id": "000094950916000011",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2016,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2016-08-12",
+    "id": "000094950916000012",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2016,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2016-11-14",
+    "id": "000094950916000017",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2016,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2017-02-13",
+    "id": "000094950917000002",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2017,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2017-05-15",
+    "id": "000094950917000004",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2017,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2017-08-14",
+    "id": "000094950917000006",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2017,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2017-11-14",
+    "id": "000094950917000008",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2018,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2018-05-15",
+    "id": "000094950918000006",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2018,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2018-08-14",
+    "id": "000094950918000008",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2018,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2018-11-14",
+    "id": "000094950918000014",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2019,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2019-05-14",
+    "id": "000094950919000006",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2019,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2019-08-14",
+    "id": "000094950919000008",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2019,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2019-11-13",
+    "id": "000094950919000010",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2019,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2020-02-14",
+    "id": "000094950920000002",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2020,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2020-05-15",
+    "id": "000094950920000003",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2020,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2020-08-14",
+    "id": "000094950920000004",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2020,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2020-11-16",
+    "id": "000094950920000005",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2020,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2021-02-16",
+    "id": "000094950921000001",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2021,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2021-08-16",
+    "id": "000094950921000018",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2021,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2021-11-15",
+    "id": "000094950921000021",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2021,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2022-02-14",
+    "id": "000094950922000001",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2022,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2022-05-16",
+    "id": "000094950922000003",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2022,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2022-08-15",
+    "id": "000094950922000006",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2022,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2022-11-14",
+    "id": "000094950922000007",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2023,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2023-08-14",
+    "id": "000179078723000005",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2023,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2023-11-13",
+    "id": "000179078723000010",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2023,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2024-02-13",
+    "id": "000094950924000001",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2024,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2024-05-14",
+    "id": "000094950924000004",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2024,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2024-08-13",
+    "id": "000094950924000007",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2024,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2024-11-14",
+    "id": "000094950924000009",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2024,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2025-02-12",
+    "id": "000179078725000003",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2025,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2025-05-14",
+    "id": "000094950925000002",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2025,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2025-08-13",
+    "id": "000094950925000004",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2025,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2025-11-13",
+    "id": "000094950925000007",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2025,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2026-02-17",
+    "id": "000094950926000001",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   },
+   {
+    "quarter": [
+     2026,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2026-08-14",
+    "id": "000094950926000005",
+    "slug": "0000949509-oaktree-capital-management-lp"
+   }
+  ]
+ },
+ "Bridgewater (Ray Dalio)": {
+  "role": "active",
+  "filings": [
+   {
+    "quarter": [
+     2015,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2016-02-11",
+    "id": "000114036116051801",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2016,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2016-05-13",
+    "id": "000114036116065095",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2016,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2016-08-10",
+    "id": "000114036116075565",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2016,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2016-11-09",
+    "id": "000114036116085573",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2016,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2017-02-10",
+    "id": "000114036117005803",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2017,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2017-05-11",
+    "id": "000114036117019802",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2017,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2017-08-10",
+    "id": "000114036117031111",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2017,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2017-11-13",
+    "id": "000114036117041998",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2017,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2018-02-13",
+    "id": "000114036118007141",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2018,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2018-05-15",
+    "id": "000114036118023865",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2018,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2018-08-13",
+    "id": "000156761918000648",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2018,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2018-11-13",
+    "id": "000156761918005788",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2018,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2019-02-13",
+    "id": "000156761919003499",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2019,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2019-05-14",
+    "id": "000156761919010822",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2019,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2019-08-13",
+    "id": "000156761919016421",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2019,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2019-11-13",
+    "id": "000156761919021161",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2019,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2020-02-13",
+    "id": "000156761920003264",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2020,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2020-05-14",
+    "id": "000156761920010047",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2020,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2020-08-12",
+    "id": "000156761920014895",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2020,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2020-11-13",
+    "id": "000156761920019382",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2020,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2021-02-12",
+    "id": "000156761921003290",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2021,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2021-05-14",
+    "id": "000117266121001153",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2021,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2021-08-13",
+    "id": "000117266121001668",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2021,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2021-11-12",
+    "id": "000117266121002162",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2021,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2022-02-14",
+    "id": "000117266122000562",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2022,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2022-05-13",
+    "id": "000117266122001289",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2022,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2022-08-11",
+    "id": "000117266122001788",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2022,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2022-11-10",
+    "id": "000117266122002357",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2022,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2023-02-13",
+    "id": "000117266123000737",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2023,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2023-05-12",
+    "id": "000117266123002051",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2023,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2023-08-11",
+    "id": "000117266123002943",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2023,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2023-11-13",
+    "id": "000117266123003769",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2023,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2024-02-14",
+    "id": "000117266124001126",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2024,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2024-05-14",
+    "id": "000117266124002257",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2024,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2024-08-14",
+    "id": "000117266124003581",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2024,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2024-11-13",
+    "id": "000117266124004671",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2024,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2025-02-13",
+    "id": "000117266125000823",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2025,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2025-05-14",
+    "id": "000117266125001828",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2025,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2025-08-13",
+    "id": "000117266125003151",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2025,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2025-11-13",
+    "id": "000117266125004777",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2025,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2026-02-13",
+    "id": "000135069426000001",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2026,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2026-05-15",
+    "id": "000135069426000002",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2026,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2026-08-14",
+    "id": "000135069426000003",
+    "slug": "0001350694-bridgewater-associates-lp"
+   },
+   {
+    "quarter": [
+     2026,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2026-11-16",
+    "id": "000135069426000004",
+    "slug": "0001350694-bridgewater-associates-lp"
+   }
+  ]
+ },
+ "Soros Fund Management": {
+  "role": "active",
+  "filings": [
+   {
+    "quarter": [
+     2015,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2016-02-16",
+    "id": "000114036116053193",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2016,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2016-05-16",
+    "id": "000114036116065687",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2016,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2016-08-15",
+    "id": "000114036116076685",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2016,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2016-11-14",
+    "id": "000114036116086458",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2016,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2017-02-14",
+    "id": "000114036117007246",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2017,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2017-05-15",
+    "id": "000114036117020681",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2017,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2017-08-14",
+    "id": "000114036117031995",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2017,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2017-11-14",
+    "id": "000114036117042749",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2017,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2018-02-14",
+    "id": "000114036118008153",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2018,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2018-05-15",
+    "id": "000114036118023894",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2018,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2018-08-14",
+    "id": "000156761918001005",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2018,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2018-11-14",
+    "id": "000156761918006245",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2018,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2019-02-14",
+    "id": "000156761919004349",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2019-05-15",
+    "id": "000156761919011174",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2019-08-14",
+    "id": "000156761919016963",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2019-11-14",
+    "id": "000156761919021542",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2020-02-14",
+    "id": "000156761920003954",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2020-05-15",
+    "id": "000156761920010474",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2020-08-14",
+    "id": "000090266420003072",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2020-11-13",
+    "id": "000090266420003949",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2021-02-16",
+    "id": "000090266421001434",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2021-05-14",
+    "id": "000090266421002758",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2021-08-13",
+    "id": "000090266421003849",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2021-11-12",
+    "id": "000090266421004929",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2022-02-11",
+    "id": "000090266422001549",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2022-05-13",
+    "id": "000090266422002935",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2022-08-12",
+    "id": "000090266422003931",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2022-11-14",
+    "id": "000090266422004896",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2023-02-13",
+    "id": "000090266423001566",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2023-05-12",
+    "id": "000090266423003018",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2023-08-11",
+    "id": "000090266423004378",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2023-11-14",
+    "id": "000090266423005529",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2024-02-14",
+    "id": "000090266424001751",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2024-05-15",
+    "id": "000090266424003649",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2024-08-14",
+    "id": "000090266424005131",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2024-11-14",
+    "id": "000090266424006588",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2025-02-14",
+    "id": "000090266425001069",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2025-05-15",
+    "id": "000090266425002391",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2025-08-14",
+    "id": "000090266425003648",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2025-11-14",
+    "id": "000090266425005044",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2026-02-13",
+    "id": "000090266426000998",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2026,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2026-05-15",
+    "id": "000090266426002529",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2026,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2026-08-14",
+    "id": "000090266426003507",
+    "slug": "0001029160-soros-fund-management-llc"
+   },
+   {
+    "quarter": [
+     2026,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2026-11-13",
+    "id": "000090266426004530",
+    "slug": "0001029160-soros-fund-management-llc"
+   }
+  ]
+ },
+ "Tiger Global": {
+  "role": "active",
+  "filings": [
+   {
+    "quarter": [
+     2015,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2016-02-16",
+    "id": "000091957416011040",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2016,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2016-05-16",
+    "id": "000091957416013223",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2016,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2016-08-15",
+    "id": "000091957416014985",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2016,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2016-11-14",
+    "id": "000091957416016596",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2016,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2017-02-14",
+    "id": "000091957417001974",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2017,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2017-05-15",
+    "id": "000091957417004286",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2017,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2017-08-14",
+    "id": "000091957417006218",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2017,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2017-11-14",
+    "id": "000091957417008069",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2017,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2018-02-14",
+    "id": "000091957418001706",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2018,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2018-05-15",
+    "id": "000091957418003754",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2018,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2018-08-14",
+    "id": "000091957418005626",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2018,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2018-11-14",
+    "id": "000091957418007445",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2018,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2019-02-14",
+    "id": "000091957419001612",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2019-05-15",
+    "id": "000091957419003690",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2019-08-14",
+    "id": "000091957419005381",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2019-11-14",
+    "id": "000091957419007198",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2020-02-14",
+    "id": "000091957420001541",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2020-05-15",
+    "id": "000091957420003646",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2020-08-14",
+    "id": "000091957420005337",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2020-11-16",
+    "id": "000091957420007148",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2021-02-16",
+    "id": "000091957421001376",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2021-05-17",
+    "id": "000091957421003697",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2021-08-16",
+    "id": "000091957421005372",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2021-11-15",
+    "id": "000091957421007099",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2022-02-14",
+    "id": "000091957422001371",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2022-05-16",
+    "id": "000091957422003470",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2022-08-15",
+    "id": "000091957422005053",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2022-11-14",
+    "id": "000091957422006727",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2023-02-14",
+    "id": "000091957423001481",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2023-05-15",
+    "id": "000091957423003305",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2023-08-14",
+    "id": "000091957423004771",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2023-11-14",
+    "id": "000091957423006372",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2024-02-14",
+    "id": "000091957424001349",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2024-05-15",
+    "id": "000091957424003172",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2024-08-14",
+    "id": "000091957424004713",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2024-11-14",
+    "id": "000091957424006690",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2025-02-14",
+    "id": "000091957425001475",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2025-05-15",
+    "id": "000091957425003217",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2025-08-14",
+    "id": "000091957425004870",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2025-11-14",
+    "id": "000091957425006931",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2026-02-17",
+    "id": "000091957426001143",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2026,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2026-05-15",
+    "id": "000091957426003362",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2026,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2026-08-14",
+    "id": "000091957426005427",
+    "slug": "0001167483-tiger-global-management-llc"
+   },
+   {
+    "quarter": [
+     2026,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2026-11-16",
+    "id": "000091957426008062",
+    "slug": "0001167483-tiger-global-management-llc"
+   }
+  ]
+ },
+ "Himalaya Capital (Li Lu)": {
+  "role": "active",
+  "filings": [
+   {
+    "quarter": [
+     2016,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2017-06-14",
+    "id": "000170932317000002",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2017,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2017-06-14",
+    "id": "000170932317000003",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2017,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2017-08-14",
+    "id": "000170932317000004",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2017,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2017-11-15",
+    "id": "000170932317000005",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2017,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2018-02-14",
+    "id": "000170932318000003",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2018,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2018-05-16",
+    "id": "000170932318000005",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2018,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2018-08-14",
+    "id": "000170932318000006",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2018,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2018-11-14",
+    "id": "000170932318000007",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2020-02-14",
+    "id": "000170932320000001",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2020-05-14",
+    "id": "000170932320000003",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2020-08-17",
+    "id": "000170932320000004",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2020-11-16",
+    "id": "000170932320000005",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2021-02-16",
+    "id": "000170932321000001",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2021-05-17",
+    "id": "000170932321000003",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2021-08-13",
+    "id": "000170932321000004",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2021-11-15",
+    "id": "000170932321000005",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2022-02-14",
+    "id": "000170932322000001",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2022-05-16",
+    "id": "000170932322000003",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2022-08-15",
+    "id": "000170932322000004",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2022-11-14",
+    "id": "000170932322000005",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2023-02-14",
+    "id": "000170932323000001",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2023-05-15",
+    "id": "000170932323000004",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2023-08-14",
+    "id": "000170932323000005",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2023-11-14",
+    "id": "000170932323000006",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2024-02-14",
+    "id": "000170932324000001",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2024-05-15",
+    "id": "000170932324000004",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2024-08-14",
+    "id": "000170932324000005",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2024-11-14",
+    "id": "000170932324000009",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2025-02-14",
+    "id": "000170932325000001",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2025-05-15",
+    "id": "000204358525000004",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2025-08-14",
+    "id": "000204358525000010",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2025-11-12",
+    "id": "000204358525000015",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2026,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2026-05-15",
+    "id": "000204358526000013",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2026,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2026-08-14",
+    "id": "000204358526000022",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   },
+   {
+    "quarter": [
+     2026,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2026-11-16",
+    "id": "000204358526000030",
+    "slug": "0001709323-himalaya-capital-management-llc"
+   }
+  ]
+ },
+ "Baillie Gifford": {
+  "role": "active",
+  "filings": [
+   {
+    "quarter": [
+     2015,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2016-02-08",
+    "id": "000108887516000091",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2016,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2016-05-05",
+    "id": "000108887516000111",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2016,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2016-08-09",
+    "id": "000108887516000116",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2016,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2016-11-09",
+    "id": "000108887516000119",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2016,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2017-02-14",
+    "id": "000108887517000041",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2017,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2017-05-12",
+    "id": "000108887517000051",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2017,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2017-08-10",
+    "id": "000108887517000057",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2017,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2017-10-20",
+    "id": "000108887517000061",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2017,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2018-02-13",
+    "id": "000108887518000034",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2018,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2018-05-10",
+    "id": "000108887518000045",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2018,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2018-07-17",
+    "id": "000108887518000050",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2018,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2018-11-13",
+    "id": "000108887518000055",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2018,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2019-02-14",
+    "id": "000108597219000001",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2019,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2019-05-01",
+    "id": "000108887519000049",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2019,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2019-08-08",
+    "id": "000108887519000058",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2019,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2019-11-07",
+    "id": "000108887519000066",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2019,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2020-02-10",
+    "id": "000108887520000057",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2020,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2020-05-08",
+    "id": "000108887520000064",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2020,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2020-08-12",
+    "id": "000108887520000079",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2020,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2020-11-12",
+    "id": "000108887520000098",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2020,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2021-02-10",
+    "id": "000108887521000058",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2021,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2021-05-06",
+    "id": "000108887521000070",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2021,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2021-08-02",
+    "id": "000108887521000081",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2021,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2021-10-19",
+    "id": "000108887521000098",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2021,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2022-01-20",
+    "id": "000108887522000036",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2022,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2022-05-05",
+    "id": "000108887522000091",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2022,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2022-08-08",
+    "id": "000108887522000108",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2022,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2022-10-27",
+    "id": "000108887522000120",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2023,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2023-05-03",
+    "id": "000108887523000083",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2023,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2023-07-28",
+    "id": "000108887523000095",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2023,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2023-11-13",
+    "id": "000108887523000112",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2023,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2024-01-26",
+    "id": "000108887524000015",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2024,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2024-05-01",
+    "id": "000108887524000067",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2024,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2024-07-25",
+    "id": "000108887524000084",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2024,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2024-11-05",
+    "id": "000108887524000110",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2024,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2025-01-31",
+    "id": "000108887525000002",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2025,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2025-05-07",
+    "id": "000108887525000049",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2025,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2025-08-06",
+    "id": "000108887525000057",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2025,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2025-10-31",
+    "id": "000108887525000079",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2025,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2026-01-23",
+    "id": "000108887526000002",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2026,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2026-05-08",
+    "id": "000108887526000037",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2026,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2026-08-06",
+    "id": "000108887526000057",
+    "slug": "0001088875-baillie-gifford-co"
+   },
+   {
+    "quarter": [
+     2026,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2026-11-09",
+    "id": "000108887526000074",
+    "slug": "0001088875-baillie-gifford-co"
+   }
+  ]
+ },
+ "HHLR (Hillhouse)": {
+  "role": "active",
+  "filings": [
+   {
+    "quarter": [
+     2018,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2019-02-14",
+    "id": "000090266419001135",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2019,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2019-05-15",
+    "id": "000090266419002354",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2019,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2019-08-14",
+    "id": "000090266419003393",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2019,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2019-11-14",
+    "id": "000090266419004332",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2019,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2020-02-14",
+    "id": "000090266420001182",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2020,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2020-05-15",
+    "id": "000090266420002116",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2020,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2020-08-14",
+    "id": "000090266420003057",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2020,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2020-11-16",
+    "id": "000090266420003976",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2020,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2021-02-12",
+    "id": "000090266421001318",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2021,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2021-05-17",
+    "id": "000090266421002788",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2021,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2021-08-16",
+    "id": "000090266421003900",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2021,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2021-11-15",
+    "id": "000090266421004965",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2021,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2022-02-14",
+    "id": "000090266422001713",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2022,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2022-05-16",
+    "id": "000090266422002981",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2022,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2022-08-15",
+    "id": "000090266422003962",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2022,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2022-11-14",
+    "id": "000090266422004882",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2022,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2023-02-14",
+    "id": "000090266423001787",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2023,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2023-05-15",
+    "id": "000090266423003092",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2023,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2023-08-14",
+    "id": "000090266423004445",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2023,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2023-11-14",
+    "id": "000090266423005540",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2023,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2024-02-14",
+    "id": "000090266424001742",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2024,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2024-05-14",
+    "id": "000090266424003550",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2024,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2024-08-14",
+    "id": "000090266424005160",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2024,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2024-11-14",
+    "id": "000090266424006604",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2024,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2025-02-14",
+    "id": "000090266425001073",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2025,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2025-05-15",
+    "id": "000090266425002421",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2025,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2025-08-14",
+    "id": "000090266425003621",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2025,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2025-11-14",
+    "id": "000090266425004996",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2025,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2026-02-17",
+    "id": "000090266426001126",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2026,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2026-05-15",
+    "id": "000091957426003551",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2026,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2026-08-14",
+    "id": "000091957426005568",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   },
+   {
+    "quarter": [
+     2026,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2026-11-16",
+    "id": "000091957426008150",
+    "slug": "0001762304-hhlr-advisors-ltd"
+   }
+  ]
+ },
+ "Greenwoods": {
+  "role": "active",
+  "filings": [
+   {
+    "quarter": [
+     2021,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2021-05-14",
+    "id": "000156761921009988",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   },
+   {
+    "quarter": [
+     2021,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2021-08-13",
+    "id": "000156761921015332",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   },
+   {
+    "quarter": [
+     2021,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2021-11-12",
+    "id": "000156761921019847",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   },
+   {
+    "quarter": [
+     2021,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2022-02-11",
+    "id": "000156761922003353",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   },
+   {
+    "quarter": [
+     2022,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2022-05-13",
+    "id": "000156761922010383",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   },
+   {
+    "quarter": [
+     2022,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2022-08-12",
+    "id": "000156761922015677",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   },
+   {
+    "quarter": [
+     2022,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2022-11-10",
+    "id": "000156761922019414",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   },
+   {
+    "quarter": [
+     2022,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2023-02-10",
+    "id": "000156761923002223",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   },
+   {
+    "quarter": [
+     2023,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2023-05-12",
+    "id": "000156761923006044",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   },
+   {
+    "quarter": [
+     2023,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2023-08-11",
+    "id": "000089457923000226",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   },
+   {
+    "quarter": [
+     2023,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2023-11-09",
+    "id": "000094366323000174",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   },
+   {
+    "quarter": [
+     2023,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2024-02-09",
+    "id": "000094366324000026",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   },
+   {
+    "quarter": [
+     2024,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2024-05-10",
+    "id": "000094366324000111",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   },
+   {
+    "quarter": [
+     2024,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2024-08-09",
+    "id": "000094366324000187",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   },
+   {
+    "quarter": [
+     2024,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2024-11-08",
+    "id": "000184813824000002",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   },
+   {
+    "quarter": [
+     2024,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2025-02-07",
+    "id": "000184813825000002",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   },
+   {
+    "quarter": [
+     2025,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2025-05-14",
+    "id": "000184813825000004",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   },
+   {
+    "quarter": [
+     2025,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2025-08-08",
+    "id": "000184813825000008",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   },
+   {
+    "quarter": [
+     2025,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2025-11-10",
+    "id": "000184813825000012",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   },
+   {
+    "quarter": [
+     2025,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2026-02-06",
+    "id": "000184813826000006",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   },
+   {
+    "quarter": [
+     2026,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2026-05-08",
+    "id": "000184813826000008",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   },
+   {
+    "quarter": [
+     2026,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2026-08-07",
+    "id": "000184813826000011",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   },
+   {
+    "quarter": [
+     2026,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2026-11-13",
+    "id": "000184813826000013",
+    "slug": "0001848138-greenwoods-asset-management-hong-kong-ltd"
+   }
+  ]
+ },
+ "Oriental Harbor (Dan Bin)": {
+  "role": "active",
+  "filings": [
+   {
+    "quarter": [
+     2024,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2024-12-02",
+    "id": "000204633324000001",
+    "slug": "0002046333-oriental-harbor-investment-master-fund"
+   },
+   {
+    "quarter": [
+     2024,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2025-01-08",
+    "id": "000204633325000001",
+    "slug": "0002046333-oriental-harbor-investment-master-fund"
+   },
+   {
+    "quarter": [
+     2025,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2025-05-19",
+    "id": "000204633325000004",
+    "slug": "0002046333-oriental-harbor-investment-master-fund"
+   },
+   {
+    "quarter": [
+     2025,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2025-10-14",
+    "id": "000204633325000012",
+    "slug": "0002046333-oriental-harbor-investment-master-fund"
+   },
+   {
+    "quarter": [
+     2025,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2026-01-27",
+    "id": "000204633326000001",
+    "slug": "0002046333-oriental-harbor-investment-master-fund"
+   },
+   {
+    "quarter": [
+     2026,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2026-04-28",
+    "id": "000204633326000002",
+    "slug": "0002046333-oriental-harbor-investment-master-fund"
+   },
+   {
+    "quarter": [
+     2026,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2026-08-11",
+    "id": "000204633326000003",
+    "slug": "0002046333-oriental-harbor-investment-master-fund"
+   },
+   {
+    "quarter": [
+     2026,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2026-10-22",
+    "id": "000204633326000004",
+    "slug": "0002046333-oriental-harbor-investment-master-fund"
+   }
+  ]
+ },
+ "Scion (Michael Burry)": {
+  "role": "active",
+  "filings": [
+   {
+    "quarter": [
+     2015,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2016-02-16",
+    "id": "000114036116052634",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2016,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2016-05-16",
+    "id": "000114036116065328",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2016,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2016-08-15",
+    "id": "000114036116076357",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2016,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2016-11-14",
+    "id": "000114036116086026",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2018,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2019-02-14",
+    "id": "000156761919004198",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2019-05-15",
+    "id": "000156761919010955",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2019-08-14",
+    "id": "000156761919016689",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2019-11-14",
+    "id": "000156761919021303",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2020-02-14",
+    "id": "000156761920003530",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2020-05-15",
+    "id": "000156761920010271",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2020-08-14",
+    "id": "000156761920015233",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2020-11-16",
+    "id": "000156761920019679",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2021-02-16",
+    "id": "000156761921003819",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2021-05-17",
+    "id": "000156761921010281",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2021-08-16",
+    "id": "000156761921015632",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2021-11-15",
+    "id": "000156761921020215",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2022-02-14",
+    "id": "000156761922003986",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2022-05-16",
+    "id": "000156761922010747",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2022-08-15",
+    "id": "000156761922015999",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2022-11-14",
+    "id": "000156761922019784",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2022,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2023-02-14",
+    "id": "000090514823000213",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2023-05-15",
+    "id": "000090514823000408",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2023-08-14",
+    "id": "000090514823000689",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2023,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2023-11-14",
+    "id": "000090514823001400",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2024-05-15",
+    "id": "000090514824001390",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2024-08-14",
+    "id": "000090514824002196",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2024-11-14",
+    "id": "000090514824003106",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2024,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2025-02-14",
+    "id": "000187920225000012",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2025-05-15",
+    "id": "000187920225000025",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2025-08-14",
+    "id": "000187920225000038",
+    "slug": "0001649339-scion-asset-management-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2025-11-03",
+    "id": "000164933925000007",
+    "slug": "0001649339-scion-asset-management-llc"
+   }
+  ]
+ },
+ "Appaloosa (David Tepper)": {
+  "role": "active",
+  "filings": [
+   {
+    "quarter": [
+     2016,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2016-05-13",
+    "id": "000165645616000007",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2016,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2016-08-12",
+    "id": "000165645616000008",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2016,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2016-11-14",
+    "id": "000165645616000010",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2016,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2017-02-14",
+    "id": "000165645617000002",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2017,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2017-05-12",
+    "id": "000165645617000003",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2017,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2017-08-14",
+    "id": "000165645617000004",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2017,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2017-11-14",
+    "id": "000165645617000005",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2017,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2018-02-14",
+    "id": "000165645618000003",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2018,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2018-05-15",
+    "id": "000165645618000004",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2018,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2018-08-14",
+    "id": "000165645618000006",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2018,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2018-11-14",
+    "id": "000165645618000007",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2018,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2019-02-14",
+    "id": "000165645619000004",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2019,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2019-05-15",
+    "id": "000165645619000005",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2019,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2019-08-14",
+    "id": "000165645619000006",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2019,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2019-11-14",
+    "id": "000165645619000008",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2019,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2020-02-14",
+    "id": "000165645620000001",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2020,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2020-05-15",
+    "id": "000165645620000002",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2020,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2020-08-14",
+    "id": "000165645620000003",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2020,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2020-11-16",
+    "id": "000165645620000004",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2020,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2021-02-16",
+    "id": "000165645621000001",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2021,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2021-05-17",
+    "id": "000165645621000002",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2021,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2021-08-16",
+    "id": "000165645621000003",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2021,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2021-11-15",
+    "id": "000165645621000004",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2021,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2022-02-14",
+    "id": "000165645622000001",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2022,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2022-05-16",
+    "id": "000165645622000002",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2022,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2022-08-15",
+    "id": "000165645622000003",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2022,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2022-11-14",
+    "id": "000165645622000004",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2022,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2023-02-14",
+    "id": "000165645623000001",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2023,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2023-05-15",
+    "id": "000165645623000002",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2023,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2023-08-14",
+    "id": "000165645623000003",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2023,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2023-11-14",
+    "id": "000165645623000004",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2023,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2024-02-14",
+    "id": "000165645624000001",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2024,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2024-05-15",
+    "id": "000165645624000002",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2024,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2024-08-14",
+    "id": "000165645624000003",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2024,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2024-11-14",
+    "id": "000165645624000004",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2024,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2025-02-10",
+    "id": "000165645625000001",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2025,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2025-05-15",
+    "id": "000165645625000005",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2025,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2025-08-14",
+    "id": "000165645625000006",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2025,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2025-11-13",
+    "id": "000165645625000007",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2025,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2026-02-17",
+    "id": "000165645626000001",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2026,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2026-05-15",
+    "id": "000165645626000002",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2026,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2026-08-14",
+    "id": "000165645626000003",
+    "slug": "0001656456-appaloosa-lp"
+   },
+   {
+    "quarter": [
+     2026,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2026-11-16",
+    "id": "000165645626000004",
+    "slug": "0001656456-appaloosa-lp"
+   }
+  ]
+ },
+ "Vanguard": {
+  "role": "giant",
+  "filings": [
+   {
+    "quarter": [
+     2015,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2016-02-08",
+    "id": "000095012316013563",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2016,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2016-05-13",
+    "id": "000095012316016978",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2016,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2016-08-10",
+    "id": "000095012316019102",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2016,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2016-11-14",
+    "id": "000095012316022127",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2016,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2017-02-14",
+    "id": "000095012317002379",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2017,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2017-05-12",
+    "id": "000095012317004736",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2017,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2017-11-14",
+    "id": "000095012317010861",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2017,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2018-02-14",
+    "id": "000095012318002112",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2018,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2018-05-15",
+    "id": "000095012318005610",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2018,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2018-08-14",
+    "id": "000095012318008557",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2018,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2019-02-14",
+    "id": "000095012319001986",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2019,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2019-05-15",
+    "id": "000114420419026247",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2019,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2019-08-14",
+    "id": "000114420419039761",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2019,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2019-11-14",
+    "id": "000110465919063765",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2019,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2020-02-14",
+    "id": "000110465920020869",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2020,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2020-05-15",
+    "id": "000110465920062244",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2020,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2020-08-14",
+    "id": "000110465920095098",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2020,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2020-11-16",
+    "id": "000110465920125446",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2020,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2021-02-12",
+    "id": "000110465921021334",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2021,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2021-05-14",
+    "id": "000110465921066511",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2021,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2021-08-13",
+    "id": "000110465921104704",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2021,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2021-11-12",
+    "id": "000110465921137530",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2021,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2022-02-14",
+    "id": "000110465922021622",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2022,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2022-05-13",
+    "id": "000110465922059997",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2022,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2022-08-12",
+    "id": "000110465922089759",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2022,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2022-11-14",
+    "id": "000110465922117903",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2022,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2023-02-10",
+    "id": "000110465923018441",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2023,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2023-08-14",
+    "id": "000110465923090886",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2024,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2024-05-10",
+    "id": "000110465924059892",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2024,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2024-08-13",
+    "id": "000110465924088892",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2024,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2024-11-13",
+    "id": "000175272424248565",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2024,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2025-02-11",
+    "id": "000175272425022205",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2025,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2025-05-09",
+    "id": "000175272425099331",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2025,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2025-08-11",
+    "id": "000175272425185843",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2025,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2025-11-07",
+    "id": "000010290925000353",
+    "slug": "0000102909-vanguard-group-inc"
+   },
+   {
+    "quarter": [
+     2025,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2026-01-29",
+    "id": "000010290926000031",
+    "slug": "0000102909-vanguard-group-inc"
+   }
+  ]
+ },
+ "BlackRock": {
+  "role": "giant",
+  "filings": [
+   {
+    "quarter": [
+     2015,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2016-02-11",
+    "id": "000108636416002274",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2016,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2016-05-10",
+    "id": "000108636416002309",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2016,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2016-08-10",
+    "id": "000103455116000004",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2016,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2016-11-08",
+    "id": "000108636416002326",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2016,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2017-02-10",
+    "id": "000108636417000005",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2017,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2017-05-12",
+    "id": "000108636417000069",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2017,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2017-08-10",
+    "id": "000108636417000071",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2017,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2017-11-14",
+    "id": "000108636417000128",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2017,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2018-02-09",
+    "id": "000108636418000003",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2018,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2018-05-09",
+    "id": "000108636418000035",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2018,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2018-08-09",
+    "id": "000108636418000066",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2018,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2018-11-09",
+    "id": "000108636418000095",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2018,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2019-02-08",
+    "id": "000108636419000003",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2019,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2019-05-09",
+    "id": "000108636419000034",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2019,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2019-11-08",
+    "id": "000108636419000103",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2019,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2020-02-13",
+    "id": "000108636420000006",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2020,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2020-05-01",
+    "id": "000108636420000038",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2020,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2020-08-14",
+    "id": "000108636420000070",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2020,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2020-11-06",
+    "id": "000142645920000005",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2020,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2021-02-05",
+    "id": "000108636421000004",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2021,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2021-05-07",
+    "id": "000108636421000038",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2021,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2021-08-11",
+    "id": "000108636421000071",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2021,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2021-11-09",
+    "id": "000108636421000104",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2021,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2022-02-10",
+    "id": "000083423722008654",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2022,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2022-05-12",
+    "id": "000083423722009651",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2022,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2022-08-12",
+    "id": "000083423722010526",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2022,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2022-11-14",
+    "id": "000108636422000004",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2022,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2023-02-13",
+    "id": "000091341423000035",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2023,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2023-05-12",
+    "id": "000108636423000015",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2023,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2023-08-11",
+    "id": "000130655023009732",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2023,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2023-11-13",
+    "id": "000130655023010335",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2023,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2024-02-13",
+    "id": "000108636424006999",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2024,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2024-05-10",
+    "id": "000108636424007638",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2024,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2024-08-13",
+    "id": "000108636424008417",
+    "slug": "0001364742-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2024,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2024-11-13",
+    "id": "000142645924000006",
+    "slug": "0002012383-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2024,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2025-02-07",
+    "id": "000106002125000002",
+    "slug": "0002012383-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2025,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2025-05-02",
+    "id": "000157641925000869",
+    "slug": "0002012383-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2025,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2025-08-12",
+    "id": "000106002125000120",
+    "slug": "0002012383-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2025,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2025-11-12",
+    "id": "000201238325002949",
+    "slug": "0002012383-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2025,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2026-02-12",
+    "id": "000201238326000920",
+    "slug": "0002012383-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2026,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2026-05-13",
+    "id": "000201238326001841",
+    "slug": "0002012383-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2026,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2026-08-07",
+    "id": "000201238326003238",
+    "slug": "0002012383-blackrock-inc"
+   },
+   {
+    "quarter": [
+     2026,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2026-11-13",
+    "id": "000201238326003985",
+    "slug": "0002012383-blackrock-inc"
+   }
+  ]
+ },
+ "Invesco": {
+  "role": "giant",
+  "filings": [
+   {
+    "quarter": [
+     2015,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2016-02-16",
+    "id": "000091420816000816",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2016,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2016-05-16",
+    "id": "000091420816001011",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2016,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2016-08-15",
+    "id": "000091420816001130",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2016,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2016-11-14",
+    "id": "000091420816001198",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2016,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2017-02-14",
+    "id": "000091420817000317",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2017,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2017-05-15",
+    "id": "000091420817000387",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2017,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2017-08-14",
+    "id": "000091420817000450",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2017,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2017-11-14",
+    "id": "000091420817000502",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2017,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2018-02-14",
+    "id": "000091420818000216",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2018,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2018-05-15",
+    "id": "000091420818000321",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2018,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2018-08-14",
+    "id": "000091420818000380",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2018,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2018-11-14",
+    "id": "000091420818000432",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2018,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2019-02-14",
+    "id": "000091420819000182",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2019,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2019-05-15",
+    "id": "000091420819000256",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2019,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2019-11-14",
+    "id": "000091420819000451",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2019,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2020-02-14",
+    "id": "000091420820000233",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2020,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2020-05-15",
+    "id": "000091420820000332",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2020,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2020-08-14",
+    "id": "000091420820000401",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2020,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2020-11-16",
+    "id": "000091420820000486",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2020,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2021-02-16",
+    "id": "000091420821000251",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2021,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2021-05-17",
+    "id": "000091420821000429",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2021,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2021-08-16",
+    "id": "000091420821000482",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2021,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2021-11-15",
+    "id": "000091420821000585",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2021,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2022-02-14",
+    "id": "000091420822000313",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2022,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2022-05-16",
+    "id": "000091420822000379",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2022,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2022-08-15",
+    "id": "000091420822000479",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2022,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2022-11-14",
+    "id": "000091420822000532",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2022,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2023-02-13",
+    "id": "000091420823000284",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2023,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2023-05-12",
+    "id": "000091420823000391",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2023,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2023-08-11",
+    "id": "000091420823000438",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2023,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2023-11-13",
+    "id": "000091420823000534",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2023,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2024-02-12",
+    "id": "000091420824000213",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2024,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2024-05-14",
+    "id": "000091420824000311",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2024,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2024-08-13",
+    "id": "000091420824000380",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2024,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2024-11-12",
+    "id": "000091420824000547",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2024,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2025-02-13",
+    "id": "000091420825000103",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2025,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2025-05-12",
+    "id": "000091420825000230",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2025,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2025-08-13",
+    "id": "000091420825000341",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2025,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2025-11-13",
+    "id": "000091420825000430",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2025,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2026-02-19",
+    "id": "000091420826000071",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2026,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2026-05-12",
+    "id": "000091420826000193",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2026,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2026-08-14",
+    "id": "000091420826000343",
+    "slug": "0000914208-invesco-ltd"
+   },
+   {
+    "quarter": [
+     2026,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2026-11-12",
+    "id": "000091420826000462",
+    "slug": "0000914208-invesco-ltd"
+   }
+  ]
+ },
+ "JPMorgan Chase": {
+  "role": "giant",
+  "filings": [
+   {
+    "quarter": [
+     2015,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2016-02-12",
+    "id": "000001961716000857",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2016,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2016-05-10",
+    "id": "000001961716000968",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2016,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2016-08-08",
+    "id": "000001961716001108",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2016,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2016-11-04",
+    "id": "000001961716001154",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2016,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2017-02-06",
+    "id": "000001961717000305",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2017,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2017-05-10",
+    "id": "000001961717000376",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2017,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2017-08-09",
+    "id": "000001961717000496",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2017,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2017-11-09",
+    "id": "000001961717000554",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2017,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2018-02-13",
+    "id": "000001961718000013",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2018,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2018-05-10",
+    "id": "000001961718000094",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2018,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2018-08-14",
+    "id": "000001961718000153",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2018,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2019-02-11",
+    "id": "000001961719000014",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2019,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2019-05-07",
+    "id": "000001961719000069",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2019,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2019-08-07",
+    "id": "000001961719000129",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2019,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2019-11-12",
+    "id": "000001961719000258",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2019,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2020-02-11",
+    "id": "000001961720000205",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2020,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2020-05-12",
+    "id": "000001961720000301",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2020,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2020-08-11",
+    "id": "000001961720000375",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2021,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2021-05-12",
+    "id": "000001961721000302",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2021,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2021-08-12",
+    "id": "000001961721000379",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2021,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2021-11-12",
+    "id": "000001961721000478",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2022,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2022-05-11",
+    "id": "000001961722000331",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2022,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2022-08-11",
+    "id": "000001961722000424",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2022,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2022-11-14",
+    "id": "000001961722000516",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2022,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2023-02-13",
+    "id": "000001961723000198",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2023,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2023-08-11",
+    "id": "000001961723000462",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2023,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2023-11-14",
+    "id": "000001961723000542",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2024,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2025-02-12",
+    "id": "000001961725000217",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2025,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2025-05-12",
+    "id": "000001961725000443",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2025,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2025-08-12",
+    "id": "000091918525000009",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2025,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2026-02-11",
+    "id": "000001961726000083",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2026,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2026-08-12",
+    "id": "000001961726000325",
+    "slug": "0000019617-jpmorgan-chase-co"
+   },
+   {
+    "quarter": [
+     2026,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2026-11-12",
+    "id": "000001961726000404",
+    "slug": "0000019617-jpmorgan-chase-co"
+   }
+  ]
+ },
+ "Charles Schwab Investment Management": {
+  "role": "giant",
+  "filings": [
+   {
+    "quarter": [
+     2015,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2016-02-11",
+    "id": "000108514616003017",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2016,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2016-05-05",
+    "id": "000108514616003596",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2016,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2016-11-14",
+    "id": "000108514616004851",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2016,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2017-02-13",
+    "id": "000108514617000565",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2017,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2017-05-15",
+    "id": "000108514617001293",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2017,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2017-08-02",
+    "id": "000108514617001607",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2017,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2017-11-13",
+    "id": "000108514617002262",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2017,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2018-01-17",
+    "id": "000108514618000152",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2018,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2018-05-07",
+    "id": "000108514618001257",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2018,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2018-08-08",
+    "id": "000108514618001898",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2018,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2018-11-13",
+    "id": "000108514618002593",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2018,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2019-02-14",
+    "id": "000108514619000877",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2019,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2019-05-14",
+    "id": "000108514619001564",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2019,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2019-08-09",
+    "id": "000108514619002177",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2019,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2019-11-08",
+    "id": "000108514619002770",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2019,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2020-02-07",
+    "id": "000108514620000439",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2020,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2020-05-15",
+    "id": "000108514620001592",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2020,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2020-11-13",
+    "id": "000108514620002919",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2020,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2021-02-16",
+    "id": "000108514621000775",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2021,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2021-05-17",
+    "id": "000108514621001720",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2021,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2021-08-16",
+    "id": "000108514621002563",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2021,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2021-11-15",
+    "id": "000108514621003391",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2021,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2022-02-11",
+    "id": "000108514622000879",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2022,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2022-05-13",
+    "id": "000108514622002078",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2022,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2022-08-15",
+    "id": "000108514622003096",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2022,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2022-11-14",
+    "id": "000108514622004055",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2022,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2023-02-13",
+    "id": "000108514623001129",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2023,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2023-05-11",
+    "id": "000108514623002266",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2023,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2023-08-09",
+    "id": "000108514623003189",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2023,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2023-11-08",
+    "id": "000108514623004202",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2023,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2024-02-06",
+    "id": "000108514624000789",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2024,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2024-05-08",
+    "id": "000108514624002332",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2024,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2024-08-12",
+    "id": "000175272424173283",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2024,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2024-11-12",
+    "id": "000175272424247180",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2024,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2025-02-06",
+    "id": "000175272425020817",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2025,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2025-08-12",
+    "id": "000175272425186359",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2025,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2025-11-10",
+    "id": "000175272425215019",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2025,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2026-02-13",
+    "id": "000175272426000003",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2026,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2026-05-15",
+    "id": "000175272426000037",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2026,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2026-08-14",
+    "id": "000175272426000057",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   },
+   {
+    "quarter": [
+     2026,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2026-11-16",
+    "id": "000088454626000417",
+    "slug": "0000884546-charles-schwab-investment-management-inc"
+   }
+  ]
+ },
+ "FMR (Fidelity)": {
+  "role": "giant",
+  "filings": [
+   {
+    "quarter": [
+     2015,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2016-02-12",
+    "id": "000031506616005622",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2016,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2016-05-16",
+    "id": "000031506616005848",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2016,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2016-08-11",
+    "id": "000031506616006144",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2016,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2016-11-14",
+    "id": "000031506616006411",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2016,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2017-02-10",
+    "id": "000031506617000983",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2017,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2017-05-11",
+    "id": "000031506617002352",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2017,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2017-11-13",
+    "id": "000031506617002895",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2017,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2018-02-12",
+    "id": "000031506618000985",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2018,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2018-05-14",
+    "id": "000031506618001924",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2018,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2018-08-10",
+    "id": "000031506618002174",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2018,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2018-11-09",
+    "id": "000031506618002467",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2018,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2019-02-13",
+    "id": "000031506619000784",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2019-05-13",
+    "id": "000031506619001533",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2019-08-13",
+    "id": "000031506619001680",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2019-11-13",
+    "id": "000031506619001769",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2019,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2020-02-07",
+    "id": "000031506620001309",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2020-05-14",
+    "id": "000031506620001509",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2020-11-13",
+    "id": "000031506620001924",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2020,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2021-02-08",
+    "id": "000031506621000776",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2021-05-14",
+    "id": "000031506621001551",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2021-08-13",
+    "id": "000031506621001700",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2021,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2022-02-14",
+    "id": "000031506622001410",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2025-08-14",
+    "id": "000031506625002231",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2025-11-13",
+    "id": "000031506625002929",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2025,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2026-02-17",
+    "id": "000031506626000611",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2026,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2026-05-15",
+    "id": "000031506626001390",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2026,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2026-08-13",
+    "id": "000031506626002260",
+    "slug": "0000315066-fmr-llc"
+   },
+   {
+    "quarter": [
+     2026,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2026-11-10",
+    "id": "000031506626002964",
+    "slug": "0000315066-fmr-llc"
+   }
+  ]
+ },
+ "Morgan Stanley": {
+  "role": "giant",
+  "filings": [
+   {
+    "quarter": [
+     2015,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2016-02-09",
+    "id": "000089542116000501",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2016,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2016-05-12",
+    "id": "000089542116000682",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2016,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2016-08-12",
+    "id": "000089542116000729",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2016,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2016-11-10",
+    "id": "000089542116000768",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2017,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2017-08-11",
+    "id": "000089542117000365",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2017,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2017-11-14",
+    "id": "000089542117000432",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2018,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2019-02-14",
+    "id": "000089542119000365",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2019,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2019-05-15",
+    "id": "000089542119000487",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2019,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2019-08-14",
+    "id": "000089542119000565",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2019,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2019-11-14",
+    "id": "000089542119000629",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2019,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2020-02-14",
+    "id": "000089542120000215",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2020,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2020-08-14",
+    "id": "000089542120000454",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2020,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2020-11-13",
+    "id": "000089542120000552",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2020,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2021-02-16",
+    "id": "000089542121000261",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2021,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2021-05-17",
+    "id": "000089542121000363",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2021,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2021-11-15",
+    "id": "000089542121000571",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2021,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2022-02-14",
+    "id": "000089542122000372",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2022,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2022-11-14",
+    "id": "000089542122000603",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2022,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2023-02-14",
+    "id": "000089542123000255",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2023,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2023-05-15",
+    "id": "000089542123000325",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2023,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2023-08-14",
+    "id": "000089542123000379",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2023,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2023-11-15",
+    "id": "000089542123000493",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2025,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2025-05-15",
+    "id": "000089542125000381",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2025,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2025-08-15",
+    "id": "000089542125000499",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2026,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2026-05-15",
+    "id": "000089542126000183",
+    "slug": "0000895421-morgan-stanley"
+   },
+   {
+    "quarter": [
+     2026,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2026-08-13",
+    "id": "000089542126000243",
+    "slug": "0000895421-morgan-stanley"
+   }
+  ]
+ },
+ "BNY Mellon": {
+  "role": "giant",
+  "filings": [
+   {
+    "quarter": [
+     2015,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2016-02-12",
+    "id": "000139077716000203",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2016,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2016-08-01",
+    "id": "000139077716000245",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2016,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2016-11-03",
+    "id": "000139077716000254",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2016,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2017-02-13",
+    "id": "000139077717000064",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2017,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2017-05-03",
+    "id": "000139077717000075",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2017,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2017-08-03",
+    "id": "000139077717000093",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2017,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2017-11-06",
+    "id": "000139077717000105",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2017,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2018-02-09",
+    "id": "000139077718000055",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2018,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2018-05-15",
+    "id": "000139077718000086",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2018,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2018-08-06",
+    "id": "000139077718000115",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2018,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2018-11-09",
+    "id": "000139077718000130",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2018,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2019-02-11",
+    "id": "000139077719000046",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2019,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2019-05-14",
+    "id": "000139077719000068",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2019,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2019-08-12",
+    "id": "000139077719000081",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2019,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2019-11-07",
+    "id": "000139077719000105",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2019,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2020-02-14",
+    "id": "000139077720000030",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2020,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2020-05-06",
+    "id": "000139077720000051",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2020,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2020-08-12",
+    "id": "000139077720000074",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2020,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2020-11-12",
+    "id": "000139077720000091",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2020,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2021-02-09",
+    "id": "000139077721000023",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2021,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2021-05-13",
+    "id": "000139077721000051",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2021,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2021-08-11",
+    "id": "000139077721000072",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2021,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2022-02-11",
+    "id": "000139077722000041",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2022,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2022-05-11",
+    "id": "000139077722000053",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2022,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2022-08-15",
+    "id": "000139077722000076",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2022,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2022-11-14",
+    "id": "000139077722000102",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2022,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2023-02-14",
+    "id": "000139077723000032",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2023,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2023-05-09",
+    "id": "000139077723000047",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2023,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2023-08-03",
+    "id": "000139077723000068",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2023,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2023-10-24",
+    "id": "000139077723000089",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2023,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2024-01-29",
+    "id": "000139077724000028",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2024,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2024-04-25",
+    "id": "000139077724000062",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2024,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2024-07-25",
+    "id": "000139077724000092",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2024,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2024-11-12",
+    "id": "000139077724000137",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2024,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2025-02-04",
+    "id": "000139077725000025",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2025,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2025-04-29",
+    "id": "000139077725000071",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2025,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2025-08-05",
+    "id": "000139077725000119",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2025,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2025-11-03",
+    "id": "000139077725000160",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2025,
+     4
+    ],
+    "form": "13F-HR",
+    "filed": "2026-02-10",
+    "id": "000139077726000018",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2026,
+     1
+    ],
+    "form": "13F-HR",
+    "filed": "2026-05-05",
+    "id": "000139077726000061",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2026,
+     2
+    ],
+    "form": "13F-HR",
+    "filed": "2026-08-06",
+    "id": "000139077726000087",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   },
+   {
+    "quarter": [
+     2026,
+     3
+    ],
+    "form": "13F-HR",
+    "filed": "2026-11-05",
+    "id": "000139077726000121",
+    "slug": "0001390777-bank-of-new-york-mellon-corp"
+   }
+  ]
+ }
+}

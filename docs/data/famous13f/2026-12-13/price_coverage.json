@@ -1,0 +1,94 @@
+{
+ "Berkshire Hathaway": [
+  0.984,
+  0.965
+ ],
+ "H&H International (Duan Yongping)": [
+  1.0,
+  0.996
+ ],
+ "Point72 (Steven Cohen)": [
+  0.864,
+  0.61
+ ],
+ "Renaissance Technologies": [
+  0.949,
+  0.822
+ ],
+ "Oaktree (Howard Marks)": [
+  0.753,
+  0.257
+ ],
+ "Bridgewater (Ray Dalio)": [
+  0.991,
+  0.957
+ ],
+ "Soros Fund Management": [
+  0.669,
+  0.387
+ ],
+ "Tiger Global": [
+  0.906,
+  0.634
+ ],
+ "Himalaya Capital (Li Lu)": [
+  0.869,
+  0.0
+ ],
+ "Baillie Gifford": [
+  0.96,
+  0.846
+ ],
+ "HHLR (Hillhouse)": [
+  0.929,
+  0.698
+ ],
+ "Greenwoods": [
+  0.999,
+  0.988
+ ],
+ "Oriental Harbor (Dan Bin)": [
+  0.96,
+  0.887
+ ],
+ "Scion (Michael Burry)": [
+  0.812,
+  0.508
+ ],
+ "Appaloosa (David Tepper)": [
+  0.896,
+  0.578
+ ],
+ "Vanguard": [
+  0.994,
+  0.973
+ ],
+ "BlackRock": [
+  0.996,
+  0.972
+ ],
+ "Invesco": [
+  0.979,
+  0.89
+ ],
+ "JPMorgan Chase": [
+  0.987,
+  0.918
+ ],
+ "Charles Schwab Investment Management": [
+  0.995,
+  0.971
+ ],
+ "FMR (Fidelity)": [
+  0.977,
+  0.936
+ ],
+ "Morgan Stanley": [
+  0.984,
+  0.948
+ ],
+ "BNY Mellon": [
+  0.995,
+  0.965
+ ]
+}

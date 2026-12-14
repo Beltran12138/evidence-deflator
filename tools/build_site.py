@@ -171,6 +171,7 @@ AUDIT_TAGS = {  # short status shown in lists; the finding text comes from audit
     "023": ("Weekly #1 is the best only 42% of weeks", "amber"),
     "024": ("Backed on chain · 93.5% from one funder's buyers", "amber"),
     "025": ("Metric passes a planted 235 bp arbitrage", "red"),
+    "026": ("0 of 15 famous 13F clones clear the bar", "red"),
 }
 
 
