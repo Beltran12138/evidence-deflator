@@ -62,3 +62,8 @@ No change of bar, sample, seed, predictor definition, outcome or rule after this
 - **Decision under the rule above: "a list exists"** (point estimate ≥ 15). Stated with it: the lower end of the interval is below 15, so this rests on 2 wallets.
 - Read after the decision, not used to change it: both wallets have positive weeks 91% and 98% of the time and a deepest drawdown of 1.7% and 0.14% on the summed weekly path, with account values near $100k. That is the shape of market making or funding carry. Whether a follower could copy such a record by mirroring positions is a separate question this test does not answer.
 - Also seen: 50 of 1,171 (4.3%) at t ≥ 2. Among those 50, none has the short-volatility shape (weekly skew ≤ −1 with ≥ 70% positive weeks); 7 wallets in the whole sample do, all below t = 2.
+
+### Part 2, run 2026-12-14, five days after the registered day (`tools/alert_list_race.py`, raw output `alert-list/race-2026-12-14.json`)
+
+- ⚠ **Deviation: read late**, with the same forward fetch as the shrink reading (see `SHRINK_PREREG.md`, Results). Part 2 needs every predictor plus a forward score, so it can have no more wallets than the shrink test. With the forward record cut at 2026-12-09 that test has 22, which is under 30. **Binding decision: "not enough data"; the reading moves to 2027-01-06 under the same rules.**
+- Late reading, not binding: 78 wallets. Δ_hit = 0.037 [−0.223, 0.287], Δ_shrunk = −0.003 [−0.144, 0.128]. This would read "no ranking claim". Spearman against `z_after`: t 0.090, shrunk 0.087, hit 0.127, pnl_rank −0.324. Against forward summed return: t 0.107, shrunk 0.191, hit 0.174, pnl_rank −0.056. 2 × 2 cell counts (hit ≥ 0.6 / t ≥ 2): 2 / 8 / 0 / 68, so the cells say nothing.
