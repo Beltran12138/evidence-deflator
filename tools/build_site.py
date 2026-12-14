@@ -123,7 +123,7 @@ def footer(scripts=""):
  <div><a class="brand" href="/">{MARK}Evidence Deflator</a>
   <p style="margin-top:14px;max-width:340px">Whether a trading record can be told apart from luck, once you allow for how it was picked. Open source.</p></div>
  <div><h4>Product</h4><ul><li><a href="/wallet/">Hyperliquid check</a></li><li><a href="/polymarket/">Polymarket check</a></li><li><a href="{CHATGPT_URL}">ChatGPT plugin</a></li><li><a href="{TG_BOT}">Telegram bot</a></li><li><a href="{EXT_URL}">Chrome extension</a></li><li><a href="/audits/">Audits</a></li><li><a href="/leaderboard/">AI trading leaderboard</a></li><li><a href="/check/">Check a backtest</a></li><li><a href="/api/">API and MCP</a></li></ul></div>
- <div><h4>Method</h4><ul><li><a href="/method/">How it works</a></li><li><a href="/method/#principles">Principles</a></li><li><a href="/q/hyperliquid-trader-skill-or-luck/">Skill or luck?</a></li><li><a href="/q/how-many-months-of-backtest/">How many months?</a></li><li><a href="/q/why-leaderboard-winner-is-not-evidence/">Why #1 is not evidence</a></li><li><a href="/leaderboard/2026-10.json">Data (JSON)</a></li></ul></div>
+ <div><h4>Method</h4><ul><li><a href="/method/">How it works</a></li><li><a href="/method/#principles">Principles</a></li><li><a href="/q/hyperliquid-trader-skill-or-luck/">Skill or luck?</a></li><li><a href="/q/how-many-months-of-backtest/">How many months?</a></li><li><a href="/q/why-leaderboard-winner-is-not-evidence/">Why #1 is not evidence</a></li><li><a href="/q/copy-famous-investors-holdings/">Copy famous holdings?</a></li><li><a href="/leaderboard/2026-10.json">Data (JSON)</a></li></ul></div>
  <div><h4>Project</h4><ul><li><a href="{REPO}">GitHub</a></li><li><a href="https://pypi.org/project/evidence-deflator/">PyPI</a></li><li><a href="/record/">Our record</a></li><li><a href="/memo/sample/">Sample memo</a></li><li><a href="{ISSUE_AUDIT}">Request an audit</a></li><li><a href="/privacy/">Privacy</a></li><li><a href="/terms/">Terms</a></li></ul></div>
 </div>
 <div class="foot-note"><span>Open source · MIT · v{VERSION}</span><span>“Cannot be ruled out as seen” is the strongest claim we make about a model’s training data.</span></div>
@@ -1530,7 +1530,35 @@ QUESTIONS = [
     ("hyperliquid-trader-skill-or-luck", "Is this Hyperliquid trader skilled or just lucky?"),
     ("how-many-months-of-backtest", "How many months of backtest or track record are enough?"),
     ("why-leaderboard-winner-is-not-evidence", "Why isn't the #1 trader on a leaderboard evidence of skill?"),
+    ("copy-famous-investors-holdings", "Can you copy what Pelosi, Buffett or BlackRock hold?"),
 ]
+FAMOUS = "data/famous13f/2026-12-13/results.json"  # audit 026; frozen cut, so this page does not change daily
+FAMOUS_SRC = {  # rules quoted on the page; archived copies were read because sec.gov is unreachable from the build machine
+    "13f": "https://www.sec.gov/rules-regulations/staff-guidance/division-investment-management-frequently-asked-questions/frequently-asked-questions-about-form-13f",
+    "13dg": "https://www.sec.gov/files/33-11253-fact-sheet.pdf",
+    "form4": "https://www.sec.gov/files/forms-3-4-5.pdf",
+    "ptr": "https://www.law.cornell.edu/uscode/text/5/13105",
+    "ranges": "https://www.law.cornell.edu/uscode/text/5/13104",
+}
+
+
+def famous_data():
+    """The audit 026 figures the holdings question quotes, in one place for both languages."""
+    with open(os.path.join(DOCS, *FAMOUS.split("/")), encoding="utf-8") as f:
+        r = json.load(f)
+    q1, q2, s2, q4 = r["q1"], r["q2"], r["q2_summary"], r["q4"]
+    best = max(s2["eligible"], key=lambda k: q2[k]["t"])
+    giants = [v for v in r["q3"].values() if "t" in v]
+    put_row = max(q4["put_rows"], key=lambda x: x[1])  # [ticker, value in $ thousands, shares]
+    return {
+        "cut": r["cut"], "nanc": q1["NANC"], "gop": q1["KRUZ"], "b2": q1["NANC"]["bar"],
+        "n": s2["N"], "bn": s2["bar"], "best": best, "best_t": q2[best]["t"], "t_ge_2": s2["t_ge_2"], "t_gt_0": s2["t_gt_0"],
+        "median_ir": s2["median_ir"], "wait": s2["wait_cost_median"], "wait_neg": s2["wait_cost_negative"],
+        "g_n": len(giants), "g_t_lt_2": sum(abs(v["t"]) < 2 for v in giants),
+        "g_beta": (min(v["beta"] for v in giants), max(v["beta"] for v in giants)), "g_ok": r["q3_summary"]["te_below_4pct_and_abs_t_below_2"],
+        "put_share": q4["put_share"], "put_tk": put_row[0], "put_val": put_row[1] / 1e3, "put_sh": put_row[2] / 1e6,
+        "put_px": put_row[1] * 1e3 / put_row[2],
+    }
 
 
 def _months(t, sharpe):
@@ -1621,6 +1649,57 @@ def build_record():
     write("record/index.html", page)
 
 
+FAMOUS_Q = "copy-famous-investors-holdings"
+FAMOUS_NOTE = ('Figures from <a href="/audits/026-copying-famous-investors.html">audit 026</a> '
+               '(<a href="/data/famous13f/2026-12-13/results.json">results.json</a>), fixed at its cut; they do not rebuild daily.')
+
+
+def _num(x):
+    return f"{x:.2f}".replace("-", "−")
+
+
+def _famous_body():
+    d, S = famous_data(), FAMOUS_SRC
+    lead = (f"You can see them, late and in part. Copying them has not beaten the S&P 500 by more than luck allows: "
+            f"the two ETFs that follow congress members' trades reach t = {_num(d['nanc']['t'])} and {_num(d['gop']['t'])} against a bar of {d['b2']:.2f}, "
+            f"and the best 13F copy of {d['n']} famous managers reaches t = {d['best_t']:.2f} against {d['bn']:.2f}.")
+    rows = [
+        ("Form 13F", "Institutions with $100 million or more in US-listed shares and some options",
+         "Within 45 days of each quarter's end", "Short positions, cash, shares listed outside the US, and every trade inside the quarter. Options appear at the value of the shares under them",
+         S["13f"]),
+        ("Schedule 13D or 13G", "Anyone owning more than 5% of a company's shares",
+         "13D: 5 business days. 13G: 5 business days, or 45 days after the quarter for institutions", "Holdings of 5% or less", S["13dg"]),
+        ("Form 4", "A company's officers, directors and owners of more than 10%", "2 business days after the trade",
+         "Anything other than their own company's securities", S["form4"]),
+        ("Periodic Transaction Report (STOCK Act)", "Members of Congress, the President, the Vice President and senior executive officials",
+         "30 days after they learn of the trade, and never more than 45", "The amount: each trade is a range, from \u201c$15,000 or less\u201d to \u201cover $50,000,000\u201d. Trades of $1,000 or less",
+         S["ptr"]),
+        ("Annual financial disclosure (OGE 278e, House and Senate reports)", "The same officials", "Once a year, for the year before",
+         "When in the year anything changed. Holdings appear as value ranges", S["ranges"]),
+        ("A public wallet", "Anyone who says an address is theirs", "Live", "Whether the address is really theirs, and whether it is all of their money", None),
+    ]
+    link = lambda a, u: f'<a href="{u}">{a}</a>' if u else a
+    table = "".join(f'<tr><td>{link(a, u)}</td><td>{b}</td><td>{c}</td><td>{e}</td></tr>' for a, b, c, e, u in rows)
+    n_, g_ = d["nanc"], d["gop"]
+    rest = f"""<h2>What each filing shows</h2>
+<div class="table-wrap"><table class="data"><thead><tr><th>Filing</th><th>Who files</th><th>How late</th><th>What it leaves out</th></tr></thead><tbody>{table}</tbody></table></div>
+<p>Each rule links to its source: the SEC's Form 13F FAQ and its notes on Schedules 13D and 13G and on Form 4, and the US Code for the officials' reports (5 U.S.C. §13105(l) and §13104).</p>
+<h2>What copying them gave</h2>
+<p>We pre-registered the test before fetching any returns (<a href="/audits/026-copying-famous-investors.html">audit 026</a>, cut {d['cut']}).</p>
+<ul>
+<li><b>Congress trades, real money.</b> NANC follows Democratic members and GOP (formerly KRUZ) Republican ones, both since February 2023. NANC returned {n_['ann_return']:.1%} a year against the S&P 500's {n_['ann_spy']:.1%}, t = {n_['t']:.2f}; its lead is what a beta of {n_['beta']:.2f} gives in a rising market, and its CAPM alpha is below zero. GOP returned {g_['ann_return']:.1%}, t = {_num(g_['t'])}. Both trail the Nasdaq 100.</li>
+<li><b>13F copies of {d['n']} managers Chinese finance media follow</b>, among them Berkshire Hathaway, Duan Yongping's H&amp;H, Li Lu's Himalaya and Michael Burry's Scion. Each copy buys the 50 largest long positions the day after the filing. The best is {html.escape(d['best'])}, t = {d['best_t']:.2f}; the bar for the best of {d['n']} is {d['bn']:.2f}. {d['t_ge_2']} of {d['n']} reach even t = 2, {d['t_gt_0']} are ahead of the S&P 500 at all, and the median information ratio is {d['median_ir']:.2f}.</li>
+</ul>
+<h2>Four questions for a holdings headline</h2>
+<p><b>How old is it?</b> A 13F filed on the deadline shows the portfolio as it was 45 days earlier, and a headline adds its own delay. Buying on the filing date instead of at the quarter's end cost a median {abs(d['wait']) * 100:.2f} points a year across the {d['n']} copies, and {d['wait_neg']} of them did worse.</p>
+<p><b>Is it options?</b> A 13F reports an option at the value of the shares under it, not what the option cost. When Scion's Q3 2025 filing was read as \u201c80% short\u201d, the {d['put_share']:.1%} was {d['put_tk']} and other puts valued as shares: ${d['put_val']:,.1f} million over {d['put_sh']:.0f} million {d['put_tk']} shares is ${d['put_px']:.2f}, the share price that day. The premium paid, which is the money at risk, is not in the filing.</p>
+<p><b>Picked from how many?</b> A manager is famous partly because of past returns, so a famous record is already the best of many. Among {d['n']} famous names the bar is t \u2265 {d['bn']:.2f}, and the real pool they were picked from is larger. <a href="/q/why-leaderboard-winner-is-not-evidence/">Why the bar rises</a>.</p>
+<p><b>Is the filer an index house?</b> BlackRock and Vanguard run the largest index funds, so a headline that one of them “bought” a stock may only reflect money flowing into those funds. Copies of 8 giant managers' 13Fs had beta between {d['g_beta'][0]:.2f} and {d['g_beta'][1]:.2f}, and {d['g_t_lt_2']} of {d['g_n']} were within t = 2 of the S&P 500. Our pre-registered test asked for more (tracking error under 4% in 6 of 8; {d['g_ok']} met it), so we do not claim it as measured.</p>
+<h2>When the record is public</h2>
+<p>On a public chain every trade is visible, so a wallet can be scored instead of copied on trust. <a href="/wallet/">Check a Hyperliquid wallet</a>, as long as you know the address is really the person's.</p>"""
+    return lead, rest
+
+
 def build_questions():
     with open(os.path.join(DOCS, "data", "hl", "latest.json"), encoding="utf-8") as f:
         hl = json.load(f)
@@ -1673,6 +1752,7 @@ def build_questions():
 <p>A PnL board ranks dollars. A large account with an ordinary return outranks a small one with an exceptional return, and PnL booked into a near-empty account cannot be turned into a return at all. In the all-time PnL top 10 on {day}, {outside} wallets had most of their PnL booked while the account held under $1,000.</p>
 <h2>What would count</h2>
 <p>A record found after the fact has already been picked for looking good. The clean test is forward: freeze the list, then watch. We froze 200 wallets from the top of the board on 2026-10-14 and publish how each does from then on, on the <a href="/wallet/">wallet page</a>.</p>"""),
+        "copy-famous-investors-holdings": _famous_body(),
     }
     for slug, q in QUESTIONS:
         lead, rest = bodies[slug]
@@ -1682,12 +1762,12 @@ def build_questions():
         page = head(f"{q} · Evidence Deflator", lead[:300], f"/q/{slug}/", extra=faq, alt=alt) + header("", alt) + f"""
 <main class="container article"><div class="split">
 <article class="prose">
-<div class="eyebrow"><span class="dot"></span>Question · data as of {day}</div>
+<div class="eyebrow"><span class="dot"></span>Question · data as of {famous_data()["cut"] if slug == FAMOUS_Q else day}</div>
 <h1 style="margin-top:16px">{html.escape(q)}</h1>
 <p class="lede" style="margin-top:14px">{lead}</p>
 {rest}
 <h2>Related questions</h2><ul>{others}</ul>
-<p class="muted small">Numbers rebuild daily from <a href="/data/hl/latest.json">latest.json</a>. Method: <a href="/method/">Method</a>. Not investment advice.</p>
+<p class="muted small">{FAMOUS_NOTE if slug == FAMOUS_Q else 'Numbers rebuild daily from <a href="/data/hl/latest.json">latest.json</a>.'} Method: <a href="/method/">Method</a>. Not investment advice.</p>
 </article></div></main>
 """ + footer()
         write(f"q/{slug}/index.html", page)
@@ -1770,6 +1850,7 @@ LLMS_TXT = f"""# Evidence Deflator
 - [Is this Hyperliquid trader skilled or just lucky?]({SITE}/q/hyperliquid-trader-skill-or-luck/)
 - [How many months of backtest or track record are enough?]({SITE}/q/how-many-months-of-backtest/)
 - [Why isn't the #1 trader on a leaderboard evidence of skill?]({SITE}/q/why-leaderboard-winner-is-not-evidence/)
+- [Can you copy what Pelosi, Buffett or BlackRock hold?]({SITE}/q/copy-famous-investors-holdings/)
 
 ## Method and data
 

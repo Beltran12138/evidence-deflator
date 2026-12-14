@@ -10,7 +10,7 @@ from opencc import OpenCC
 
 _S2T = OpenCC("s2t")
 HANT_WORDS = [("賬戶", "帳戶"), ("默認", "預設"), ("鏈接", "連結"), ("信息", "資訊"), ("打分", "評分"), ("周", "週"),
-              ("纔", "才"), ("覈", "核"), ("爲", "為"), ("喫", "吃"), ("着", "著")]  # s2t emits the older forms
+              ("纔", "才"), ("覈", "核"), ("爲", "為"), ("喫", "吃"), ("着", "著"), ("伯裏", "伯里"), ("實時", "即時")]  # s2t emits the older forms
 # Language-switch labels are fixed per language, so they must not go through s2t.
 LABELS = {"⟦JIAN⟧": "简体", "⟦FAN⟧": "繁體"}
 LANGS = {"zh-Hans": "/zh-hans/", "zh-Hant": "/zh-hant/"}
@@ -26,7 +26,9 @@ Q = [
     ("hyperliquid-trader-skill-or-luck", "这个 Hyperliquid 交易员是实力还是运气？", "实力还是运气？"),
     ("how-many-months-of-backtest", "回测或实盘记录要多少个月才够？", "要几个月？"),
     ("why-leaderboard-winner-is-not-evidence", "为什么排行榜第一名不算实力的证据？", "榜首不算证据"),
+    ("copy-famous-investors-holdings", "能照抄佩罗西、巴菲特、贝莱德的持仓吗？", "抄名人持仓？"),
 ]
+ZH_MANAGER = {"Oaktree (Howard Marks)": "橡树资本（霍华德·马克斯）", "H&H International (Duan Yongping)": "H&H（段永平）"}
 PRIVACY = "地址不会发送给我们。我们用 Cloudflare Web Analytics 统计页面访问，不使用 cookie；每完成一次检验，页面会向我们的接口记一次数，只带页面语言，不带别的。"
 
 
@@ -305,6 +307,49 @@ def wallet_page(B, hl, lang):
     return finish(page, lang)
 
 
+FAMOUS_NOTE = ('数字来自<a href="/audits/026-copying-famous-investors.html">审计 026</a>（英文，'
+               '<a href="/data/famous13f/2026-12-13/results.json">results.json</a>），固定在它的截止日，不每天重建。')
+
+
+def famous_body(B, P):
+    d, S = B.famous_data(), B.FAMOUS_SRC
+    best = ZH_MANAGER.get(d["best"], d["best"])
+    lead = (f"看得到，但晚，而且不全。照抄的结果没有跑赢标普 500 到运气解释不了的程度：跟踪国会议员交易的两只 ETF，"
+            f"t 分别是 {B._num(d['nanc']['t'])} 和 {B._num(d['gop']['t'])}，门槛是 {d['b2']:.2f}；{d['n']} 位知名管理人的 13F 照抄组合里，"
+            f"最好的 t = {d['best_t']:.2f}，门槛是 {d['bn']:.2f}。")
+    rows = [
+        ("Form 13F", "管理美股及部分期权 1 亿美元以上的机构", "每季度结束后 45 天内",
+         "空头、现金、非美国上市的股票，以及季度内的每一笔交易。期权按标的股票的市值申报", S["13f"]),
+        ("Schedule 13D 或 13G", "持有某公司 5% 以上股份的人", "13D：5 个工作日。13G：5 个工作日，机构可在季度结束后 45 天内",
+         "5% 及以下的持仓", S["13dg"]),
+        ("Form 4", "公司高管、董事和持股 10% 以上的股东", "交易后 2 个工作日", "本公司证券以外的一切", S["form4"]),
+        ("定期交易报告（STOCK Act）", "国会议员、总统、副总统和高级行政官员", "得知交易后 30 天内，最迟不超过交易后 45 天",
+         "金额：每笔只报区间，从「15,000 美元及以下」到「5,000 万美元以上」；1,000 美元及以下的交易不用报", S["ptr"]),
+        ("年度财务披露（OGE 278e、众议院和参议院报告）", "同上", "每年一次，报上一年", "一年里什么时候变动的；持仓只报价值区间", S["ranges"]),
+        ("公开钱包", "任何说某个地址是自己的人", "实时", "地址是不是真的属于他，是不是他的全部资金", None),
+    ]
+    link = lambda a, u: f'<a href="{u}">{a}</a>' if u else a
+    table = "".join(f'<tr><td>{link(a, u)}</td><td>{b}</td><td>{c}</td><td>{e}</td></tr>' for a, b, c, e, u in rows)
+    n_, g_ = d["nanc"], d["gop"]
+    rest = f"""<h2>每种披露能看到什么</h2>
+<div class="table-wrap"><table class="data"><thead><tr><th>披露文件</th><th>谁要申报</th><th>晚多久</th><th>不包含什么</th></tr></thead><tbody>{table}</tbody></table></div>
+<p>每条规则都链接到原文：SEC 的 Form 13F 常见问题、关于 Schedule 13D/13G 和 Form 4 的说明，以及美国法典中官员申报的条文（5 U.S.C. §13105(l) 和 §13104）。</p>
+<h2>照抄的结果</h2>
+<p>检验在拉取任何收益数据之前就做了预注册（<a href="/audits/026-copying-famous-investors.html">审计 026</a>，截止 {d['cut']}）。</p>
+<ul>
+<li><b>国会议员交易，真金白银。</b>NANC 跟踪民主党议员，GOP（原 KRUZ）跟踪共和党议员，都从 2023 年 2 月开始运作。NANC 年化 {n_['ann_return']:.1%}，同期标普 500 是 {n_['ann_spy']:.1%}，t = {n_['t']:.2f}；它领先的部分，正是 {n_['beta']:.2f} 的 beta 在上涨市里会带来的，CAPM alpha 是负的。GOP 年化 {g_['ann_return']:.1%}，t = {B._num(g_['t'])}。两只都跑输纳斯达克 100。</li>
+<li><b>中文财经媒体常追的 {d['n']} 位管理人的 13F 照抄组合</b>，包括巴菲特的伯克希尔、段永平的 H&amp;H、李录的喜马拉雅和迈克尔·伯里的 Scion。每份 13F 公布后的第二天买入前 50 大多头持仓。最好的是{best}，t = {d['best_t']:.2f}；{d['n']} 选 1 的门槛是 {d['bn']:.2f}。达到 t = 2 的有 {d['t_ge_2']} 个，跑赢标普 500 的有 {d['t_gt_0']} 个，信息比率中位数是 {d['median_ir']:.2f}。</li>
+</ul>
+<h2>看到持仓新闻时，先问四个问题</h2>
+<p><b>这是多久以前的？</b>在截止日当天申报的 13F，显示的是 45 天前的组合，新闻还要再晚几天。在申报日买入、而不是在季度末买入同样的持仓，{d['n']} 个照抄组合的中位数每年少赚 {abs(d['wait']) * 100:.2f} 个百分点，其中 {d['wait_neg']} 个变差。</p>
+<p><b>是不是期权？</b>13F 按标的股票的市值申报期权，而不是期权本身的价格。Scion 2025 年三季度的 13F 被解读成「80% 做空 AI」，这 {d['put_share']:.1%} 是把 {d['put_tk']} 等看跌期权按股票市值算出来的：{d['put_val'] / 100:.2f} 亿美元 ÷ {d['put_sh'] * 100:,.0f} 万股 {d['put_tk']} = {d['put_px']:.2f} 美元，正是当天的股价。真正承担风险的权利金，13F 里没有。</p>
+<p><b>是从多少人里挑出来的？</b>一位管理人出名，部分是因为过去的收益，所以有名的记录本来就是很多人里最好的那个。{d['n']} 位名人里挑 1 位，门槛就是 t ≥ {d['bn']:.2f}，而他们真正被挑出来的候选池更大。<a href="{P}q/why-leaderboard-winner-is-not-evidence/">为什么门槛会升高</a>。</p>
+<p><b>申报的是不是指数巨头？</b>贝莱德、先锋管理着最大的指数基金，所以「贝莱德买入某股」这类新闻，可能只是资金流进了这些基金。8 家巨头的 13F 照抄组合，beta 在 {d['g_beta'][0]:.2f} 到 {d['g_beta'][1]:.2f} 之间，{d['g_n']} 家里有 {d['g_t_lt_2']} 家和标普 500 的差距在 t = 2 以内。我们预注册的检验要求更严（8 家里至少 6 家跟踪误差低于 4%，实际只有 {d['g_ok']} 家），所以这一点不算已测得。</p>
+<h2>记录公开的时候</h2>
+<p>在公链上，每一笔交易都看得见，所以可以给钱包打分，而不是凭信任照抄。<a href="{P}">检验一个 Hyperliquid 钱包</a>，前提是你确认这个地址真的属于那个人。</p>"""
+    return lead, rest
+
+
 def question_pages(B, hl, lang):
     P = LANGS[lang]
     pnl, roi = hl["boards"]["pnl"], hl["boards"]["roi30"]
@@ -358,6 +403,7 @@ def question_pages(B, hl, lang):
 <p>PnL 榜按美元排。收益率普通的大账户，会排在收益率惊人的小账户前面；记在几乎空账户里的盈亏，根本换算不成收益率。{day} 的全期 PnL 前 10 里，有 {outside} 个钱包的大部分盈亏是在账户不足 $1,000 时记下的。</p>
 <h2>什么才算数</h2>
 <p>事后找出来的记录，本来就是因为看起来好才被挑中的。干净的检验是前向的：先冻结名单，再看。我们在 2026-10-14 冻结了榜单前列的 200 个钱包，在<a href="{P}">钱包页面</a>公开每个钱包此后的表现。</p>"""),
+        "copy-famous-investors-holdings": famous_body(B, P),
     }
     others = "".join(f'<li><a href="{P}q/{slug}/">{q}</a></li>' for slug, q, _ in Q)
     for slug, q, _ in Q:
@@ -368,12 +414,12 @@ def question_pages(B, hl, lang):
         page = head(B, lang, f"{q} · Evidence Deflator", lead[:160], f"{P}q/{slug}/", alt, extra=faq) + header(B, P, lang, slug, alt) + f"""
 <main class="container article"><div class="split">
 <article class="prose">
-<div class="eyebrow"><span class="dot"></span>问题 · 数据截至 {day}</div>
+<div class="eyebrow"><span class="dot"></span>问题 · 数据截至 {B.famous_data()["cut"] if slug == B.FAMOUS_Q else day}</div>
 <h1 style="margin-top:16px">{q}</h1>
 <p class="lede" style="margin-top:14px">{lead}</p>
 {rest}
 <h2>相关问题</h2><ul>{others}</ul>
-<p class="muted small">数字每天根据 <a href="/data/hl/latest.json">latest.json</a> 重建。方法：<a href="{P}method/">方法</a>。不构成投资建议。</p>
+<p class="muted small">{FAMOUS_NOTE if slug == B.FAMOUS_Q else '数字每天根据 <a href="/data/hl/latest.json">latest.json</a> 重建。'}方法：<a href="{P}method/">方法</a>。不构成投资建议。</p>
 </article></div></main>
 """ + footer(B, P)
         yield f"{P.strip('/')}/q/{slug}/index.html", finish(page, lang)
