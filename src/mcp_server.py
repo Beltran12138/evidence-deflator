@@ -577,7 +577,10 @@ def hyperliquid_wallet(address: str, picked_from: Optional[int] = None) -> Dict[
         gains), ``pnl_outside_record`` (most PnL was booked while the account
         held under $1,000, so it cannot be turned into a return), ``short_vol_shape``
         (mostly winning weeks with skew of -1 or lower: selling volatility or
-        averaging down; t can rate it strong until the large loss). **Report the
+        averaging down; t can rate it strong until the large loss),
+        ``loss_beyond_balance`` (a week lost more than the account held at its
+        start, so money came in mid-week; such weeks swamp t, which can sit near
+        zero while most of the money is gone). **Report the
         flags with the verdict.** A past record is not the user's future
         returns after fees, latency and slippage.
 

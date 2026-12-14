@@ -175,6 +175,7 @@ const HL = (() => {
       if (net > 0 && gains.length && Math.max(...gains) / tot > 0.5) out.push('one_week_majority');
       const sh = shape(rets);
       if (sh && sh.skew <= -1 && sh.up >= 0.7) out.push('short_vol_shape');
+      if (rets.some(([r]) => r <= -1)) out.push('loss_beyond_balance');
     }
     const ph = Object.fromEntries(pf).allTime.pnlHistory;
     const total = ph.length ? +ph[ph.length - 1][1] - +ph[0][1] : 0;
