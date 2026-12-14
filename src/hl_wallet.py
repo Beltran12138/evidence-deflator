@@ -179,6 +179,9 @@ def flags(pf, rets, counted):
         sh = shape(rets)
         if sh and sh["skew"] is not None and sh["skew"] <= -1 and sh["up"] >= 0.7:
             out.append("short_vol_shape")
+        if any(r <= -1 for r, _ in rets):
+            # lost at least the week's starting balance: only possible if money came in during the week
+            out.append("loss_beyond_balance")
     pnl = pf["allTime"]["pnlHistory"]
     total = float(pnl[-1][1]) - float(pnl[0][1]) if pnl else 0.0
     if total > 0 and (total - counted) / total > 0.5:
